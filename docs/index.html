@@ -3,167 +3,432 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>New and Noteworthy</title>
+<title>Little World</title>
+<meta name="description" content="Little World is a 3D sandbox gaming platform built with Java and OpenGL for desktop and mobile.">
+<meta name="theme-color" content="#282B52">
+<link rel="icon" href="dokuwiki/media/wiki/favicon.ico">
 <style>
-body{font-family:sans-serif;max-width:60em;margin:0 auto;padding:1em;line-height:1.5;color:#222}
-nav{border-bottom:1px solid #ccc;margin-bottom:1em;padding-bottom:.5em}
-img{max-width:100%}
-table{border-collapse:collapse;margin:1em 0}
-th,td{border:1px solid #ccc;padding:.3em .6em;text-align:left;vertical-align:top}
-th{background:#eee}
-pre{background:#f4f4f4;padding:.6em;overflow:auto}
-.wrap-left{float:left;margin:0 1em 1em 0}
-.wrap-right{float:right;margin:0 0 1em 1em}
-.wrap-center{text-align:center}
-.gallery a{display:inline-block;margin:0 .3em .3em 0}
+:root{
+  --primary:#2566B8;
+  --secondary:#6CC4F2;
+  --accent:#FBD363;
+  --dark:#282B52;
+  --light:#EEF4F3;
+  --success:#3F8A32;
+  --muted:#A39C52;
+  --danger:#B0432F;
+  --footer:#271D19;
+  --radius:14px;
+  --shadow:0 2px 6px rgba(40,43,82,.08),0 8px 24px rgba(40,43,82,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--dark);background:var(--light)}
+img{max-width:100%;display:block}
+a{color:var(--primary)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1100px,100% - 2rem);margin-inline:auto}
+section{padding:4rem 0}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,4vw,2.2rem)}
+.section-head{margin-bottom:2rem}
+.section-head p{margin:0;max-width:40em;opacity:.8}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:10;background:var(--dark);color:#fff}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem}
+.brand img{width:28px;height:28px}
+.site-header nav{display:flex;gap:1.2rem}
+.site-header nav a{color:#fff;text-decoration:none;opacity:.85}
+.site-header nav a:hover{opacity:1;color:var(--secondary)}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--primary) 100%);color:#fff;padding:3.5rem 0 4.5rem}
+.hero .container{display:grid;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2.4rem,7vw,4rem);margin-bottom:.3em}
+.hero h1 span{color:var(--accent)}
+.hero p{font-size:1.1rem;max-width:36em}
+.hero p strong{color:var(--secondary)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:var(--dark)}
+.btn-primary:hover{background:#fff}
+.btn-ghost{border-color:var(--secondary);color:#fff}
+.btn-ghost:hover{background:rgba(108,196,242,.2)}
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.35);background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(min-width:900px){.hero .container{grid-template-columns:1fr 1.15fr}}
+
+/* news tiles */
+#news{background:var(--light)}
+.tiles{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.tile{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .15s}
+.tile:hover{transform:translateY(-4px)}
+.tile-img{aspect-ratio:16/10;background:linear-gradient(135deg,var(--secondary),var(--primary));display:grid;place-items:center}
+.tile-img img{width:100%;height:100%;object-fit:cover}
+.tile-img img.placeholder{width:48px;height:48px;object-fit:contain;opacity:.6}
+.tile-body{padding:1rem 1.1rem 1.2rem}
+.tile time,.tag{display:inline-block;font-size:.8rem;font-weight:600;padding:.1rem .6rem;border-radius:999px;background:color-mix(in srgb,var(--muted) 22%,#fff);color:var(--dark)}
+.tag-new{background:var(--success);color:#fff;margin-left:.4rem}
+.tile h3{font-size:1.05rem;margin:.6rem 0 0}
+.tile h3 a{color:var(--dark);text-decoration:none}
+.tile h3 a::after{content:"";position:absolute;inset:0}
+.tile:hover h3 a{color:var(--primary)}
+
+/* archive */
+.archive{margin-top:2rem;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow)}
+.archive summary{cursor:pointer;list-style:none;padding:1rem 1.4rem;font-weight:700;color:var(--primary);display:flex;justify-content:space-between;align-items:center}
+.archive summary::-webkit-details-marker{display:none}
+.archive summary::after{content:"+";font-size:1.4rem;line-height:1}
+.archive[open] summary::after{content:"\2212"}
+.archive .when-open,.archive[open] .when-closed{display:none}
+.archive[open] .when-open{display:inline}
+.archive ul{list-style:none;margin:0;padding:0 1.4rem 1.2rem;columns:2 300px;column-gap:2rem}
+.archive li{break-inside:avoid;padding:.35rem 0;border-top:1px solid color-mix(in srgb,var(--muted) 25%,#fff)}
+.archive li time{display:block;font-size:.8rem;opacity:.65}
+.archive h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dark);opacity:.65;margin:1.2rem 1.4rem .2rem}
+.archive h3 + ul{padding-top:.4rem}
+
+/* about */
+#about{background:#fff}
+.about-intro{display:grid;gap:1rem 3rem;margin-bottom:2.5rem}
+.about-intro p{margin:0}
+@media(min-width:800px){.about-intro{grid-template-columns:1fr 1fr}}
+.features{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.feature{background:var(--light);border-radius:var(--radius);overflow:hidden;border-top:4px solid var(--secondary)}
+.feature img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.feature div{padding:1rem 1.2rem 1.2rem}
+.feature h3{font-size:1.15rem;color:var(--primary)}
+.feature ul{margin:0;padding-left:1.1rem}
+.feature li{margin:.25rem 0}
+.feature li::marker{color:var(--muted)}
+.feature.plain{border-top-color:var(--accent)}
+
+/* team */
+#team{background:var(--dark);color:#fff}
+#team .section-head p{opacity:.85}
+.team{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.member{text-align:center;padding:1.5rem 1rem;border-radius:var(--radius);background:rgba(255,255,255,.07);border:1px solid rgba(108,196,242,.25)}
+.member img{width:96px;height:96px;margin:0 auto .8rem;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
+.member h3{margin:0 0 .2rem;font-size:1.15rem}
+.member a{color:var(--secondary);font-size:.9rem;word-break:break-word}
+
+/* footer */
+footer{background:var(--footer);color:#fff;padding:2rem 0;font-size:.9rem}
+footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+footer a{color:var(--accent)}
+
+@media(max-width:600px){section{padding:3rem 0}.site-header nav{gap:.9rem;font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile,.btn{transition:none}}
 </style>
 </head>
 <body>
-<nav><a href="index.html">Little World</a></nav>
-<main>
-<div class="wrap wrap-right">
-<table>
-<tr><th>Current State</th></tr>
-<tr><td>Closed Alpha</td></tr>
-<tr><td>v170903 (Auto Update)</td></tr>
-</table>
-</div>
-<p><iframe width="480" height="288" src="https://www.youtube.com/embed/bJrr2TO3_5k" frameborder="0" allowfullscreen></iframe> <br></p>
-<p><strong>Little World</strong> is a 3D gaming platform built with Java and OpenGL for Desktop, Android and IOS.
-Actually it combines aspects from the following games <em>Minecraft, Zelda, Harvest Moon, Survival Games, Dwarven Fortress</em>. <br>
-It is build with the help of an open community and is targeted to also generate steady Income.</p>
-<h1 id="new_and_noteworthy">New and Noteworthy</h1>
-<ul>
-<li><a href="rendered/blog/main/20170925_094046.html">March this Year a opportunity came up to relocate to a …</a></li>
-<li><a href="rendered/blog/main/20170928_070706.html">Cuz more people are interessted in more regular updates i …</a></li>
-<li><a href="rendered/blog/main/20170929_204450.html">Some other update from the meantime is that Angel did some …</a></li>
-<li><a href="rendered/blog/main/20171018_201854.html">Unfortunately last week i broke my left hand so some things …</a></li>
-<li><a href="rendered/blog/main/20171209_204412.html">My hand recovered to nearly 85%, so business as usual is …</a></li>
-<li><a href="rendered/blog/main/20171221_164928.html">Shared link</a></li>
-<li><a href="rendered/blog/main/20180115_222635.html">In preparation to a broader usertest the code was fitted …</a></li>
-<li><a href="rendered/blog/main/20180325_215309.html">Sorry for the late update but time is sparse more than ever …</a></li>
-<li><a href="rendered/blog/main/20180327_045303.html">A little update on top. Now there spawn meteorite fragments …</a></li>
-<li><a href="rendered/blog/main/20180330_192328.html">Shared link</a></li>
-<li><a href="rendered/blog/main/20180415_225143.html">Unfortunately there is no better visualization than code …</a></li>
-<li><a href="rendered/blog/main/20180710_052800.html">Just implementing the new Animals: Donkey, Fish, Pig, Cavy …</a></li>
-<li><a href="rendered/blog/main/20180722_234826.html">Now animals are spawning all over the world.</a></li>
-<li><a href="rendered/blog/main/20180725_230124.html">Just some impression, coop ...</a></li>
-<li><a href="rendered/blog/main/20180908_005738.html">Little preview, sundawn with tinted cirrus clouds and …</a></li>
-<li><a href="rendered/blog/main/20180909_222046.html">Shared link</a></li>
-<li><a href="rendered/blog/main/20190326_004524.html">I just wanna share some progress:</a></li>
-<li><a href="rendered/blog/main/20240428_122315.html">Shared link</a></li>
-<li><a href="rendered/blog/main/big_bigger_little_world.html">Big, Bigger, Little World</a></li>
-<li><a href="rendered/blog/main/biomes_extended.html">Biomes Extended</a></li>
-<li><a href="rendered/blog/main/biomes_have_arrived.html">Biomes have Arrived</a></li>
-<li><a href="rendered/blog/main/clear_prospects.html">Clear Prospects</a></li>
-<li><a href="rendered/blog/main/closed_aaaaalphaaaaa.html">Closed AAAAAlphaaaaa!!!</a></li>
-<li><a href="rendered/blog/main/crops_mushrooms.html">Crops &amp; Mushrooms</a></li>
-<li><a href="rendered/blog/main/daddy_2.0.html">Daddy 2.0</a></li>
-<li><a href="rendered/blog/main/daisy_flowers.html">Daisy Flowers</a></li>
-<li><a href="rendered/blog/main/drowned_in_the_ocean.html">Drowned in the Ocean</a></li>
-<li><a href="rendered/blog/main/extending.html">Extending</a></li>
-<li><a href="rendered/blog/main/further_and_further.html">Further and further</a></li>
-<li><a href="rendered/blog/main/getting_friends.html">Getting Friends</a></li>
-<li><a href="rendered/blog/main/has_moved.html">has moved...</a></li>
-<li><a href="rendered/blog/main/home_sweet_home.html">Home sweet Home</a></li>
-<li><a href="rendered/blog/main/hudcraft.html">HudCraft</a></li>
-<li><a href="rendered/blog/main/hudcraft_-_revenge.html">HudCraft - Revenge</a></li>
-<li><a href="rendered/blog/main/i_ve_done_a_lot.html">I've done a lot</a></li>
-<li><a href="rendered/blog/main/just_another_update.html">Just another Update</a></li>
-<li><a href="rendered/blog/main/let_there_be_light.html">Let there be light</a></li>
-<li><a href="rendered/blog/main/no_title.html">No Title</a></li>
-<li><a href="rendered/blog/main/on_the_go.html">Take a Break</a></li>
-<li><a href="rendered/blog/main/play_and_polish.html">Play and Polish</a></li>
-<li><a href="rendered/blog/main/progress_in_motion.html">Progress in Motion</a></li>
-<li><a href="rendered/blog/main/silent_night.html">Silent Night</a></li>
-<li><a href="rendered/blog/main/so_far.html">So far</a></li>
-<li><a href="rendered/blog/main/some_update.html">Some Update</a></li>
-<li><a href="rendered/blog/main/spring_break.html">Spring Break</a></li>
-<li><a href="rendered/blog/main/teasing.html">Teasing</a></li>
-<li><a href="rendered/blog/main/to_milestone_1.html">To Milestone 1</a></li>
-<li><a href="rendered/blog/main/whats_this.html">Whats this?!</a></li>
-</ul>
-<h1 id="about_the_game">About the Game</h1>
-<p><a href="dokuwiki/media/wiki/favicon.ico"><img src="dokuwiki/media/wiki/favicon.ico" alt=""></a><strong>Little World</strong> is a Gaming Platform intended with a lifetime of at least 7 years and continueous developement.
-Programmed using Java and OpenGL it runs on desktop (Win,Lin,Mac) as well as mobile devices (Android, IOS).</p>
-<p>Its a <strong>MMPORP &amp; Sandbox Game</strong> and incoporates many aspects from Games like Minecraft, Dwarfen Fortress, Stranded, Lost in Blue, Second Live, Harvest Moon and Zelda to name a few, driven by a fixed angle/isometric 3D engine using pixelart.
-Developed by a international team it has no usual organization structure and is guided by a philosophic concept about selfdevelopement.</p>
-<p>The game is actually playable in an closed Alpha state. Already implemented or future features will be:</p>
-<div class="wrap wrap-right">
-<p><img src="dokuwiki/media/public/about/world.jpg" alt=""><br>
-<img src="dokuwiki/media/public/about/craft.jpg" alt=""><br>
-<img src="dokuwiki/media/public/about/farm.jpg" alt=""><br>
-<img src="dokuwiki/media/public/about/dig.jpg" alt=""><br>
-<img src="dokuwiki/media/public/about/family.jpg" alt=""><br>
-<img src="dokuwiki/media/public/about/craft2.jpg" alt=""><br></p>
-</div>
-<ul><li>Endless procedural generated world with a huge amount of combinations of real world chracteristics<ul><li>Biomes, Temperature, Moisture, Height, Caves, Water bodies</li><li>a dynamic Weathermodel and seasons</li><li>inteligent wild animals from ants to zebras</li><li>living nature with growing and starving plants according to environment conditions like light</li><li>myterious caves and living underground biomes</li><li>Underwater landscapes and flowing fluids</li><li>enjoy awefull nature sceneries and stunning ambients</li></ul></li></ul>
-<ul><li>Crafting system with thousands of items and objects to craft<ul><li>refine materials or build big automated factories</li><li>build large cities</li><li>forge tools or burn clay and glass</li></ul></li></ul>
-<ul><li>Farm and care animals as big or small you want<ul><li>Cook delicious recipes from your crops, you can even make pizza</li><li>Milk cows, shear sheeps or slaughter pigs</li><li>drive big farming machinery to get things done more efficiently</li></ul></li></ul>
-<ul><li>Digging &amp; Underground<ul><li>play a dwarf or live in caves to daily search for valuables minerals or treasures</li><li>forge with lava and get to the core of the world</li></ul></li></ul>
-<ul><li>Alchemy &amp; Herbs<ul><li>find rare seeds, build mushroom farms and brew magic potions</li><li>inspired by real world botanics</li></ul></li></ul>
-<ul><li>Take a char or rule a tribe<ul><li>marry the one of your dreams and have kids</li><li>build up complex relationships</li><li>get old, die from diseases or after having a good live</li><li>share and play a single char or whole family with your friends</li><li>lead a dwarfen tribe or another race</li></ul></li></ul>
-<ul><li>Abilities and Experience<ul><li>enjoy unique abilities per race and age</li><li>get better and more efficiently as you learn</li><li>teach others in getting more efficient</li><li>Fish, Chop, Plow and many many more...</li></ul></li></ul>
-<ul><li>Enjoy funny minigames to get advantages</li></ul>
-<ul><li>low numbers &amp; the imanent death<ul><li>no level 99 and no 9.999.999 gold</li><li>nothing lasts forever, every creature will die anything archieved can be lost</li></ul></li></ul>
-<h1 id="the_team">The Team</h1>
-<div class="wrap wrap-left">
-<table>
-<tr><th>Xyan</th></tr>
-<tr><td><img src="dokuwiki/media/public/team/profile/p_xyanm.jpg" alt="" width="100"></td></tr>
-<tr><td><a href="http://xyan.no-ip.org">Xyan.no-ip.org</a></td></tr>
-</table>
-</div>
-<div class="wrap wrap-left">
-<table>
-<tr><th>Irina</th></tr>
-<tr><td><img src="dokuwiki/media/public/team/profile/p_irina.jpg" alt="" width="100"></td></tr>
-<tr><td><a href="http://kimyri.deviantart.com">Kimyri.deviantart.com</a></td></tr>
-<tr><td><strong><a href="rendered/intern/graphics/lists/irena.html">List for Irina</a></strong></td></tr>
-</table>
-</div>
-<div class="wrap wrap-left">
-<table>
-<tr><th>Andre</th></tr>
-<tr><td><img src="dokuwiki/media/public/team/profile/andre.jpg" alt="" width="100"></td></tr>
-<tr><td><a href="http://steamcommunity.com/id/axobi">Axobi@Steam</a></td></tr>
-</table>
-</div>
-<div class="wrap wrap-left">
-<table>
-<tr><th>Angel</th></tr>
-<tr><td><img src="dokuwiki/media/public/team/profile/angel.jpg" alt="" width="100"></td></tr>
-<tr><td><a href="http://agifarclor.deviantart.com">Agifarclor.deviantart.com</a></td></tr>
-<tr><td><strong><a href="rendered/intern/graphics/lists/angel.html">List for Angel</a></strong></td></tr>
-</table>
-</div>
-<div class="wrap wrap-left">
-<table>
-<tr><th>Vlad</th></tr>
-<tr><td><img src="dokuwiki/media/public/team/profile/dsc_0236_chb.jpg" alt="" width="100"></td></tr>
-<tr><td><a href="http://kharaktic.com">kharaktic.com</a></td></tr>
-</table>
-</div>
-<h1 id="links">Links</h1>
-<h2 id="public_sheets">Public Sheets</h2>
-<table>
-<tr><td><strong>Accounting</strong></td><td><strong>Game</strong></td><td><strong>Media</strong></td><td><strong>Contribute</strong></td></tr>
-<tr><td><a href="rendered/accounting/spendings.html">Spendings</a></td><td><a href="rendered/concepts/game.html">About</a></td><td><a href="rendered/public/devlog.html">Screen Devlog</a></td><td><a href="rendered/promo/support.html">Support the Project</a></td></tr>
-<tr><td><a href="rendered/public/contacts.html">Contacts</a></td><td><a href="rendered/game/stats.html">Game Card</a></td><td><a href="rendered/public/showcase.html">Showcase</a></td><td><a href="rendered/promo/support.html">Contribute</a></td></tr>
-<tr><td></td><td>Community</td><td></td><td></td></tr>
-<tr><td></td><td><a href="rendered/concepts/monetization.html">Monetization</a></td><td></td><td></td></tr>
-</table>
-<h2 id="department_sheets">Department Sheets</h2>
-<table>
-<tr><th>Project</th><th>Networks</th><th>Communities</th></tr>
-<tr><td><a href="http://phabricator.little-world.cc/">Management</a></td><td>Google+</td><td><a href="https://www.patreon.com/little_world">Patreon</a></td></tr>
-<tr><td><a href="rendered/graphics/roadmap.html">Gfx &amp; Design</a></td><td><a href="https://www.facebook.com/LittleWorldTeam">Facebook</a></td><td><a href="http://steamcommunity.com/sharedfiles/filedetails/?id=756327853">Steam Greenlight</a></td></tr>
-<tr><td><a href="https://tracker.toptal.com">TopTracker</a></td><td>Twitter</td><td></td></tr>
-<tr><td></td><td>Forum/BB</td><td></td></tr>
-<tr><td></td><td>Blogs</td><td></td></tr>
-<tr><td></td><td>YouTube</td><td></td></tr>
-<tr><td></td><td>Other</td><td></td></tr>
-</table>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="#top"><img src="dokuwiki/media/wiki/favicon.ico" alt="">Little World</a>
+    <nav aria-label="Main">
+      <a href="#news">News</a>
+      <a href="#about">About</a>
+      <a href="#team">Team</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container">
+    <div>
+      <h1>Little <span>World</span></h1>
+      <p><strong>Little World</strong> is a 3D gaming platform built with Java and OpenGL for desktop, Android and iOS. It combines aspects of <em>Minecraft, Zelda, Harvest Moon, Survival Games</em> and <em>Dwarf Fortress</em>.</p>
+      <p>It is built with the help of an open community and aims to generate a steady income.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#news">New and Noteworthy</a>
+        <a class="btn btn-ghost" href="#about">About the Game</a>
+      </div>
+    </div>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/bJrr2TO3_5k" title="Little World intro video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="container">
+    <div class="section-head">
+      <h2>New and Noteworthy</h2>
+      <p>The latest updates from the development blog.</p>
+    </div>
+
+    <div class="tiles">
+      <article class="tile">
+        <div class="tile-img"><img class="placeholder" src="dokuwiki/media/wiki/favicon.ico" alt=""></div>
+        <div class="tile-body">
+          <time datetime="2024-04-28">2024-04-28</time><span class="tag tag-new">Latest</span>
+          <h3><a href="rendered/blog/main/20240428_122315.html">Shared link</a></h3>
+        </div>
+      </article>
+      <article class="tile">
+        <div class="tile-img"><img class="placeholder" src="dokuwiki/media/wiki/favicon.ico" alt=""></div>
+        <div class="tile-body">
+          <time datetime="2019-03-26">2019-03-26</time>
+          <h3><a href="rendered/blog/main/20190326_004524.html">I just wanna share some progress</a></h3>
+        </div>
+      </article>
+      <article class="tile">
+        <div class="tile-img"><img class="placeholder" src="dokuwiki/media/wiki/favicon.ico" alt=""></div>
+        <div class="tile-body">
+          <time datetime="2018-09-09">2018-09-09</time>
+          <h3><a href="rendered/blog/main/20180909_222046.html">Shared link</a></h3>
+        </div>
+      </article>
+      <article class="tile">
+        <div class="tile-img"><img src="facebook/media/Fotos_416228587276269/1842383639209247.png" alt="" loading="lazy"></div>
+        <div class="tile-body">
+          <time datetime="2018-09-08">2018-09-08</time>
+          <h3><a href="rendered/blog/main/20180908_005738.html">Little preview, sundawn with tinted cirrus clouds …</a></h3>
+        </div>
+      </article>
+      <article class="tile">
+        <div class="tile-img"><img src="facebook/media/Fotos_416228587276269/1775831705864441.jpg" alt="" loading="lazy"></div>
+        <div class="tile-body">
+          <time datetime="2018-07-25">2018-07-25</time>
+          <h3><a href="rendered/blog/main/20180725_230124.html">Just some impression, coop …</a></h3>
+        </div>
+      </article>
+      <article class="tile">
+        <div class="tile-img"><img src="facebook/media/Fotos_416228587276269/1770917353022543.jpg" alt="" loading="lazy"></div>
+        <div class="tile-body">
+          <time datetime="2018-07-22">2018-07-22</time>
+          <h3><a href="rendered/blog/main/20180722_234826.html">Now animals are spawning all over the world.</a></h3>
+        </div>
+      </article>
+    </div>
+
+    <details class="archive">
+      <summary><span><span class="when-closed">Show all 48 posts</span><span class="when-open">Hide all posts</span></span></summary>
+
+      <h3>Facebook posts</h3>
+      <ul>
+        <li><time datetime="2024-04-28">2024-04-28</time><a href="rendered/blog/main/20240428_122315.html">Shared link</a></li>
+        <li><time datetime="2019-03-26">2019-03-26</time><a href="rendered/blog/main/20190326_004524.html">I just wanna share some progress</a></li>
+        <li><time datetime="2018-09-09">2018-09-09</time><a href="rendered/blog/main/20180909_222046.html">Shared link</a></li>
+        <li><time datetime="2018-09-08">2018-09-08</time><a href="rendered/blog/main/20180908_005738.html">Little preview, sundawn with tinted cirrus clouds …</a></li>
+        <li><time datetime="2018-07-25">2018-07-25</time><a href="rendered/blog/main/20180725_230124.html">Just some impression, coop …</a></li>
+        <li><time datetime="2018-07-22">2018-07-22</time><a href="rendered/blog/main/20180722_234826.html">Now animals are spawning all over the world.</a></li>
+        <li><time datetime="2018-07-10">2018-07-10</time><a href="rendered/blog/main/20180710_052800.html">Just implementing the new Animals: Donkey, Fish, Pig, Cavy …</a></li>
+        <li><time datetime="2018-04-15">2018-04-15</time><a href="rendered/blog/main/20180415_225143.html">Unfortunately there is no better visualization than code …</a></li>
+        <li><time datetime="2018-03-30">2018-03-30</time><a href="rendered/blog/main/20180330_192328.html">Shared link</a></li>
+        <li><time datetime="2018-03-27">2018-03-27</time><a href="rendered/blog/main/20180327_045303.html">A little update on top. Now there spawn meteorite fragments …</a></li>
+        <li><time datetime="2018-03-25">2018-03-25</time><a href="rendered/blog/main/20180325_215309.html">Sorry for the late update but time is sparse more than ever …</a></li>
+        <li><time datetime="2018-01-15">2018-01-15</time><a href="rendered/blog/main/20180115_222635.html">In preparation to a broader usertest the code was fitted …</a></li>
+        <li><time datetime="2017-12-21">2017-12-21</time><a href="rendered/blog/main/20171221_164928.html">Shared link</a></li>
+        <li><time datetime="2017-12-09">2017-12-09</time><a href="rendered/blog/main/20171209_204412.html">My hand recovered to nearly 85%, so business as usual is …</a></li>
+        <li><time datetime="2017-10-18">2017-10-18</time><a href="rendered/blog/main/20171018_201854.html">Unfortunately last week i broke my left hand so some things …</a></li>
+        <li><time datetime="2017-09-29">2017-09-29</time><a href="rendered/blog/main/20170929_204450.html">Some other update from the meantime is that Angel did some …</a></li>
+        <li><time datetime="2017-09-28">2017-09-28</time><a href="rendered/blog/main/20170928_070706.html">Cuz more people are interessted in more regular updates i …</a></li>
+        <li><time datetime="2017-09-25">2017-09-25</time><a href="rendered/blog/main/20170925_094046.html">March this Year a opportunity came up to relocate to a …</a></li>
+      </ul>
+
+      <h3>Devlog</h3>
+      <ul>
+        <li><a href="rendered/blog/main/big_bigger_little_world.html">Big, Bigger, Little World</a></li>
+        <li><a href="rendered/blog/main/biomes_extended.html">Biomes Extended</a></li>
+        <li><a href="rendered/blog/main/biomes_have_arrived.html">Biomes have Arrived</a></li>
+        <li><a href="rendered/blog/main/clear_prospects.html">Clear Prospects</a></li>
+        <li><a href="rendered/blog/main/closed_aaaaalphaaaaa.html">Closed AAAAAlphaaaaa!!!</a></li>
+        <li><a href="rendered/blog/main/crops_mushrooms.html">Crops &amp; Mushrooms</a></li>
+        <li><a href="rendered/blog/main/daddy_2.0.html">Daddy 2.0</a></li>
+        <li><a href="rendered/blog/main/daisy_flowers.html">Daisy Flowers</a></li>
+        <li><a href="rendered/blog/main/drowned_in_the_ocean.html">Drowned in the Ocean</a></li>
+        <li><a href="rendered/blog/main/extending.html">Extending</a></li>
+        <li><a href="rendered/blog/main/further_and_further.html">Further and further</a></li>
+        <li><a href="rendered/blog/main/getting_friends.html">Getting Friends</a></li>
+        <li><a href="rendered/blog/main/has_moved.html">has moved...</a></li>
+        <li><a href="rendered/blog/main/home_sweet_home.html">Home sweet Home</a></li>
+        <li><a href="rendered/blog/main/hudcraft.html">HudCraft</a></li>
+        <li><a href="rendered/blog/main/hudcraft_-_revenge.html">HudCraft - Revenge</a></li>
+        <li><a href="rendered/blog/main/i_ve_done_a_lot.html">I've done a lot</a></li>
+        <li><a href="rendered/blog/main/just_another_update.html">Just another Update</a></li>
+        <li><a href="rendered/blog/main/let_there_be_light.html">Let there be light</a></li>
+        <li><a href="rendered/blog/main/no_title.html">No Title</a></li>
+        <li><a href="rendered/blog/main/on_the_go.html">Take a Break</a></li>
+        <li><a href="rendered/blog/main/play_and_polish.html">Play and Polish</a></li>
+        <li><a href="rendered/blog/main/progress_in_motion.html">Progress in Motion</a></li>
+        <li><a href="rendered/blog/main/silent_night.html">Silent Night</a></li>
+        <li><a href="rendered/blog/main/so_far.html">So far</a></li>
+        <li><a href="rendered/blog/main/some_update.html">Some Update</a></li>
+        <li><a href="rendered/blog/main/spring_break.html">Spring Break</a></li>
+        <li><a href="rendered/blog/main/teasing.html">Teasing</a></li>
+        <li><a href="rendered/blog/main/to_milestone_1.html">To Milestone 1</a></li>
+        <li><a href="rendered/blog/main/whats_this.html">Whats this?!</a></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head">
+      <h2>About the Game</h2>
+    </div>
+
+    <div class="about-intro">
+      <p><strong>Little World</strong> is a gaming platform intended to have a lifetime of at least seven years and continuous development. Programmed with Java and OpenGL, it runs on desktop (Windows, Linux, Mac) as well as mobile devices (Android, iOS).</p>
+      <p>It is an <strong>MMPORP &amp; sandbox game</strong> that draws on Minecraft, Dwarf Fortress, Stranded, Lost in Blue, Second Life, Harvest Moon and Zelda, driven by a fixed-angle isometric 3D engine using pixel art. Developed by an international team, it has no usual organizational structure and is guided by a philosophical concept of self-development.</p>
+    </div>
+
+    <div class="features">
+      <article class="feature">
+        <img src="dokuwiki/media/public/about/world.jpg" alt="" loading="lazy">
+        <div>
+          <h3>An endless, procedural world</h3>
+          <ul>
+            <li>Biomes, temperature, moisture, height, caves and water bodies</li>
+            <li>A dynamic weather model and seasons</li>
+            <li>Intelligent wild animals from ants to zebras</li>
+            <li>Plants that grow and starve with light and environment</li>
+            <li>Mysterious caves and living underground biomes</li>
+            <li>Underwater landscapes and flowing fluids</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="dokuwiki/media/public/about/craft.jpg" alt="" loading="lazy">
+        <div>
+          <h3>Crafting</h3>
+          <ul>
+            <li>Thousands of items and objects to craft</li>
+            <li>Refine materials or build big automated factories</li>
+            <li>Build large cities</li>
+            <li>Forge tools or burn clay and glass</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="dokuwiki/media/public/about/farm.jpg" alt="" loading="lazy">
+        <div>
+          <h3>Farming &amp; animals</h3>
+          <ul>
+            <li>Farm and care for animals, as big or small as you want</li>
+            <li>Cook recipes from your crops, even pizza</li>
+            <li>Milk cows, shear sheep or slaughter pigs</li>
+            <li>Drive big farming machinery</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="dokuwiki/media/public/about/dig.jpg" alt="" loading="lazy">
+        <div>
+          <h3>Digging &amp; underground</h3>
+          <ul>
+            <li>Play a dwarf or live in caves, searching for minerals and treasures</li>
+            <li>Forge with lava and reach the core of the world</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="dokuwiki/media/public/about/family.jpg" alt="" loading="lazy">
+        <div>
+          <h3>Take a character or rule a tribe</h3>
+          <ul>
+            <li>Marry the one of your dreams and have kids</li>
+            <li>Build up complex relationships</li>
+            <li>Grow old, or die from disease</li>
+            <li>Share a single character or a whole family with friends</li>
+            <li>Lead a dwarven tribe or another race</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature plain">
+        <div>
+          <h3>Alchemy &amp; herbs</h3>
+          <ul>
+            <li>Find rare seeds, build mushroom farms and brew magic potions</li>
+            <li>Inspired by real-world botany</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature plain">
+        <div>
+          <h3>Abilities &amp; experience</h3>
+          <ul>
+            <li>Unique abilities per race and age</li>
+            <li>Get better and more efficient as you learn</li>
+            <li>Teach others to become more efficient</li>
+            <li>Fish, chop, plow and many more …</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature plain">
+        <div>
+          <h3>Minigames</h3>
+          <ul>
+            <li>Enjoy funny minigames to gain advantages</li>
+          </ul>
+        </div>
+      </article>
+      <article class="feature plain">
+        <div>
+          <h3>Low numbers &amp; imminent death</h3>
+          <ul>
+            <li>No level 99 and no 9,999,999 gold</li>
+            <li>Nothing lasts forever: every creature will die and anything achieved can be lost</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="container">
+    <div class="section-head">
+      <h2>The Team</h2>
+      <p>Thank you to the former team, who put their time, talent and passion into Little World.</p>
+    </div>
+
+    <div class="team">
+      <div class="member">
+        <img src="dokuwiki/media/public/team/profile/p_xyanm.jpg" alt="Xyan" loading="lazy">
+        <h3>Xyan</h3>
+        <a href="http://xyan.no-ip.org" rel="noopener">xyan.icu</a>
+      </div>
+      <div class="member">
+        <img src="dokuwiki/media/public/team/profile/p_irina.jpg" alt="Irina" loading="lazy">
+        <h3>Irina</h3>
+        <a href="http://kimyri.deviantart.com" rel="noopener">kimyri.deviantart.com</a>
+      </div>
+      <div class="member">
+        <img src="dokuwiki/media/public/team/profile/andre.jpg" alt="Andre" loading="lazy">
+        <h3>Andre</h3>
+        <a href="http://steamcommunity.com/id/axobi" rel="noopener">Axobi@Steam</a>
+      </div>
+      <div class="member">
+        <img src="dokuwiki/media/public/team/profile/angel.jpg" alt="Angel" loading="lazy">
+        <h3>Angel</h3>
+        <a href="http://agifarclor.deviantart.com" rel="noopener">agifarclor.deviantart.com</a>
+      </div>
+      <div class="member">
+        <img src="dokuwiki/media/public/team/profile/dsc_0236_chb.jpg" alt="Vlad" loading="lazy">
+        <h3>Vlad</h3>
+        <a href="http://kharaktic.com" rel="noopener">kharaktic.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  <div class="container">
+    <span>Little World</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
 </body>
 </html>
