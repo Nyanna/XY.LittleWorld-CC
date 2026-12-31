@@ -1,0 +1,60 @@
+{{:wiki:favicon.ico|}}**Little World** is a Gaming Platform intended with a lifetime of at least 7 years and continueous developement.
+Programmed using Java and OpenGL it runs on desktop (Win,Lin,Mac) as well as mobile devices (Android, IOS).
+
+Its a **MMPORP & Sandbox Game** and incoporates many aspects from Games like Minecraft, Dwarfen Fortress, Stranded, Lost in Blue, Second Live, Harvest Moon and Zelda to name a few, driven by a fixed angle/isometric 3D engine using pixelart.
+Developed by a international team it has no usual organization structure and is guided by a philosophic concept about selfdevelopement.
+
+The game is actually playable in an closed Alpha state. Already implemented or future features will be:
+<WRAP right>
+{{:public:about:world.jpg?nolink}}\\
+{{:public:about:craft.jpg?nolink}}\\
+{{:public:about:farm.jpg?nolink}}\\
+{{:public:about:dig.jpg?nolink}}\\
+{{:public:about:family.jpg?nolink}}\\
+{{:public:about:craft2.jpg?nolink}}\\
+</WRAP>
+  * Endless procedural generated world with a huge amount of combinations of real world chracteristics
+    * Biomes, Temperature, Moisture, Height, Caves, Water bodies
+    * a dynamic Weathermodel and seasons
+    * inteligent wild animals from ants to zebras
+    * living nature with growing and starving plants according to environment conditions like light
+    * myterious caves and living underground biomes
+    * Underwater landscapes and flowing fluids
+    * enjoy awefull nature sceneries and stunning ambients
+
+  * Crafting system with thousands of items and objects to craft
+    * refine materials or build big automated factories
+    * build large cities
+    * forge tools or burn clay and glass
+
+  * Farm and care animals as big or small you want
+    * Cook delicious recipes from your crops, you can even make pizza
+    * Milk cows, shear sheeps or slaughter pigs
+    * drive big farming machinery to get things done more efficiently
+
+  * Digging & Underground
+    * play a dwarf or live in caves to daily search for valuables minerals or treasures
+    * forge with lava and get to the core of the world
+
+  * Alchemy & Herbs
+    * find rare seeds, build mushroom farms and brew magic potions
+    * inspired by real world botanics
+
+  * Take a char or rule a tribe
+    * marry the one of your dreams and have kids
+    * build up complex relationships
+    * get old, die from diseases or after having a good live
+    * share and play a single char or whole family with your friends
+    * lead a dwarfen tribe or another race
+
+  * Abilities and Experience
+    * enjoy unique abilities per race and age
+    * get better and more efficiently as you learn
+    * teach others in getting more efficient
+    * Fish, Chop, Plow and many many more...
+
+  * Enjoy funny minigames to get advantages
+
+  * low numbers & the imanent death
+    * no level 99 and no 9.999.999 gold
+    * nothing lasts forever, every creature will die anything archieved can be lost

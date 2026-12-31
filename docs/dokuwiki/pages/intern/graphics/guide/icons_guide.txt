@@ -1,0 +1,27 @@
+====== Icons ======
+Below you an set of actually used icons.
+
+  * icons should start at 32x32
+  * most icons will have an bumping heartbeat like animation when creatures perform certain actions ([[:start|see demo video]])
+  * it would be best that icons should give an clear meaning about its purpose
+  * icons should not be time age specific (a computer wont fit in an ancient environment)
+  * icons should not be genre specific (a machine gun is no suitable weapon icon for an fantasy game)
+  * icons don't have to be animated on its own
+
+
+{{:intern:graphics:replace:icons:ent_bag2.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_chatbubble.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_forkspoon.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_goto.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_hammer.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_spoon1.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_spawn.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_stamina.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_water2.png?nolink |}}
+{{:intern:graphics:replace:icons:ico_zzzfloat.png?nolink|}}
+
+===== Learnings - 1st Icon Iteration =====
+
+  * icons get heavy scaled (dark main with bright outlines seems to scale badly)
+
+{{:intern:graphics:guide:revised1.png?direct&300|}}

@@ -1,0 +1,24 @@
+====== Play and Polish ======
+
+{{ :public:devlog:screens:base49.png?200|}}
+Very very much polishment was done and the first alpha cycle has come to an end, at least one will follow.
+  * configurable ui scale
+  * 182 improvements => minor tasks, medium tasks, bug fixes and polish issues
+  * added new movement interpolation to encounter even big latency
+  * refactored core game control flows and improved server performance for massive loads
+  * exchanged a lot of assets
+  * added: 2 birches, beech, some new actions, login screens, character selection screens, server and chat message hints, water/underwater and coastline plants, underground decorations and item spawns
+  * improved underground mode and underground selection
+  * pagination for inventory lists
+  * GChart standalone application to visualize and tweak plant growth cycles
+  * simplified and tweak some game mechanics to more fun
+  * overhaul of shader driven darkmode
+  * adapted nearly all crafting recipes
+
+
+
+
+
+
+
+

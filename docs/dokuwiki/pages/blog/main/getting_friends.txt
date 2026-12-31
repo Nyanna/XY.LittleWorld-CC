@@ -1,0 +1,26 @@
+====== Getting Friends ======
+{{ :public:devlog:screens:base34.png?200|}}
+Please welcome Brad, Lydia and Claude on the farm.
+
+  * added soil, plowing and seeding crops, added nice tool house
+  * indoor mode was tweaked a bit
+  * roof have now edges and flat roof parts, a lot of assets were added
+  * ki was improved to chat and to don't get bored
+  * light has now an influence of how good you sleep
+  * a lot of code and asset cleanups
+\\
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,17 @@
+====== Replacements ======
+
+===== Crops =====
+{{gallery> : intern:graphics:replace:crops?40x40&800X600&5&crop&showname }}
+\\
+===== Icons =====
+{{gallery> : intern:graphics:replace:icons?40x40&800X600&5&crop&showname }}
+\\
+===== Items =====
+{{gallery> : intern:graphics:replace:items?40x40&800X600&5&crop&showname }}
+\\
+===== Objects=====
+{{gallery> : intern:graphics:replace:objects?40x40&800X600&5&crop&showname }}
+\\
+===== Plants =====
+{{gallery> : intern:graphics:replace:plants?40x40&800X600&5&crop&showname }}
+\\

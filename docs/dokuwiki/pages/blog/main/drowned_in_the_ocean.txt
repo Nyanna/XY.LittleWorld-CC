@@ -1,0 +1,8 @@
+====== Drowned in the Ocean ======
+{{ :public:devlog:screens:base23.png?200|}}
+New Element water and Basic entity type fluids are proud to reache the Game
+
+  * water actually only in oceans but next time also in rivers and ponds, transparent
+  * lot of improvements to the world generator plus some new trees, scaling, adaption, extend
+  * height profiles now spans an greater dynamic range
+  * implemented and improved tree patterns, new canyon tree pattern

@@ -1,0 +1,73 @@
+<WRAP right>
+^  Current State          ^
+|  Closed Alpha           |
+|  v170903 (Auto Update)  |
+</WRAP>
+{{ youtube>bJrr2TO3_5k?480x288&autoplay=1&rel=0 }} \\
+
+**Little World** is a 3D gaming platform built with Java and OpenGL for Desktop, Android and IOS.
+Actually it combines aspects from the following games //Minecraft, Zelda, Harvest Moon, Survival Games, Dwarven Fortress//. \\
+It is build with the help of an open community and is targeted to also generate steady Income.
+
+====== New and Noteworthy ======
+
+{{blog>blog:main?2}}
+
+//
+//
+====== About the Game ======
+
+{{page>concepts:game}}
+====== The Team ======
+<WRAP left>
+^  Xyan                                               ^
+|  {{ :public:team:profile:p_xyanm.jpg?100&nolink }}  |
+|  [[http://xyan.no-ip.org|Xyan.no-ip.org]]           |
+</WRAP>
+
+
+<WRAP left>
+^  Irina                                                   ^
+|  {{:public:team:profile:p_irina.jpg?100&nolink}}         |
+|  [[http://kimyri.deviantart.com|Kimyri.deviantart.com]]  |
+| **[[intern:graphics:lists:irena|List for Irina]]**       |
+</WRAP>
+
+<WRAP left>
+^  Andre                                              ^
+| {{ :public:team:profile:andre.jpg?100&nolink }}     |
+| [[http://steamcommunity.com/id/axobi|Axobi@Steam]]  |
+</WRAP>
+
+<WRAP left>
+^  Angel                                                           ^
+|  {{:public:team:profile:angel.jpg?100&nolink}}                   |
+|  [[http://agifarclor.deviantart.com|Agifarclor.deviantart.com]]  |
+| **[[intern:graphics:lists:angel|List for Angel]]**               |
+</WRAP>
+
+<WRAP left>
+^  Vlad                                                 ^
+| {{:public:team:profile:dsc_0236_chb.jpg?100&nolink}}  |
+| [[http://kharaktic.com|kharaktic.com]]                |
+</WRAP>
+
+====== Links ======
+===== Public Sheets =====
+
+| **Accounting**                      | **Game**                                | **Media**                        | **Contribute**                         |
+| [[accounting:spendings|Spendings]]  | [[concepts:game|About]]                 | [[public:devlog|Screen Devlog]]  | [[promo:support|Support the Project]]  |
+| [[public:contacts|Contacts]]        | [[game:stats|Game Card]]                | [[public:showcase|Showcase]]     | [[promo:support|Contribute]]           |
+|                                     | [[concepts:community|Community]]        |                                  |                                        |
+|                                     | [[concepts:monetization|Monetization]]  |                                  |                                        |
+
+===== Department Sheets =====
+
+^ Project                                            ^ Networks                                               ^ Communities                                                                           ^
+| [[http://phabricator.little-world.cc/|Management]]  | [[social:google|Google+]]                              | [[https://www.patreon.com/little_world|Patreon]]                                      |
+| [[graphics:roadmap|Gfx & Design]]                  | [[https://www.facebook.com/LittleWorldTeam|Facebook]]  | [[http://steamcommunity.com/sharedfiles/filedetails/?id=756327853|Steam Greenlight]]  |
+| [[https://tracker.toptal.com|TopTracker]]          | [[social:twitter|Twitter]]                             |                                                                                       |
+|                                                    | [[social:forum|Forum/BB]]                              |                                                                                       |
+|                                                    | [[social:blog|Blogs]]                                  |                                                                                       |
+|                                                    | [[social:youtube|YouTube]]                             |                                                                                       |
+|                                                    | [[social:minor|Other]]                                 |                                                                                       |

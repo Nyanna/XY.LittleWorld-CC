@@ -1,0 +1,10 @@
+====== Big, Bigger, Little World ======
+{{ :public:devlog:screens:base24.png?200|}}
+Whohoo impressive technical updates
+
+  * game is able to render and calculate on an midrange laptop an radius of 90 chunks by using 502 MB offheap in sum 2.5 GB RAM instead of prior 7gb and an prior max range of 32 chunks.
+  * improves startup time from 9 to 3 seconds
+  * improved render preparation speed which leads to 20% fps increase
+  * i reached the limit of my gfx memory at around 95 chunks render radius
+ //
+//

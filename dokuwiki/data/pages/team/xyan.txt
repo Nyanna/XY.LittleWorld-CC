@@ -1,3 +1,0 @@
-  - link wiki data folders to github project
-  - game trailer
-  - 

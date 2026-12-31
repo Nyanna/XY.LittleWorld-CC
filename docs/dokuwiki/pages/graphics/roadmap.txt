@@ -1,0 +1,87 @@
+
+====== Assets ======
+
+===== Introduction =====
+Actually the following attributes are used for assets in the game.
+
+  * Isometric view, 45° side, 35° top
+  * there is actually no hardware rendered shadows, but assets can have a shadow at arround 2 o'clock
+  * items/trees/plants laying on the ground are tiles rendered in the correct angles in front of the camera
+  * items in the inventory are plain rendered in front of the camera
+  * some objects like walls/roofs/fences are real 3d modeled, textured and rendered objects
+  * actually there is no shadow or light shading or calculation
+  * asset image can be used as textures, icons and objects like plants and trees
+  * some objects like anvils are also just planes rendered in the correct angle
+
+===== Guidelines =====
+
+^ Plants should orient on the                                                                                      ^  Items should orient on the                            ^ Creatures actualy use the                                     ^ Cooking or Miscellaneous                                                                                           ^
+| **[[intern:graphics:guide:plants guide|Plants Guide]]**\\ **[[intern:graphics:guide:crops guide|Crops Guide]]**  | **[[intern:graphics:guide:items guide|Items Guide]]**  | **[[intern:graphics:guide:creatures guide|Creature Guide]]**  | **[[intern:graphics:guide:cooking guide|Cooking Guide]]**\\ **[[intern:graphics:guide:icons guide|Icons Guide]]**\\  **[[intern:graphics:guide:objects guide|Objects Guide]]**  |
+ \\
+
+
+===== Reference Screens =====
+  * games scales fluent
+  * game has an fixed lead perspective
+  * user interface also scales on devices
+
+  * [[https://youtu.be/tn5i-T7KaPE|Gameplay Video]]\\ 
+[[http://little-world.cc/lib/exe/fetch.php?media=intern:graphics:guides:ref_screen3.psd|{{:intern:graphics:guides:ref_screen3.png?direct&200}}]]\\
+
+{{:intern:graphics:guides:ref_screen1.png?direct&200 |}}
+{{:intern:graphics:guides:ref_screen2.png?direct&200 |}}
+{{:intern:graphics:guides:ref_screen4.png?direct&200}}\\
+\\ 
+These reference screens are usefull for fitting assets into the theme or to get an general impression.
+----
+
+===== Priority A =====
+Assets that are important for further developement process.
+Priority A are mostly derived from already implemented or planed features. So they are more urgent.
+
+**[[intern:graphics:lists:irena|List for Irina]]**\\ 
+**[[intern:graphics:lists:angel|List for Angel]]**\\ 
+[[intern:graphics:lists:prioritya|Backlog]]
+
+----
+===== Priority B =====
+Lots of creative freedom. Assets gets included as they are complete and lead the developement.
+Priority B is a creative gap between things that make up the game progress and things that must be done.
+When it is not impossible every by creativity driven asset will get included. 
+
+^Name^Comments^3^
+||||
+
+----
+===== Priority C =====
+To prevent copyright infrightments for an commercial release assets with dubios source and unclear ownership have to be replaced.
+
+[[graphics:replace|Assets need to replace]]
+----
+===== Priority D =====
+Upcomming features like replacing the character and add animated frames for sleeping, working doing things.
+
+ * add animations to all assets done so far
+
+^ Name                 ^ Type          ^ Comments                                                                                                                                                 ^
+| Fish trap            | Object        | like lost in blue                                                                                                                                        |
+| Vanilla plants       | Plants        | at the size of one tile, with at minimum 3 stages - free to choose more                                                                                  |
+| Vanilla rod          | Item Cooking                                                                                                                                                            ||
+| Garlik Plants        | Plants        | at the size of one tile, with at minimum 3 stages - like onion                                                                                           |
+| Pea Plants           | Plants        | at the size of one tile, with at minimum 3 stages - vegetable                                                                                            |
+| Sugar cane Plants    | Plants        | at the size of one tile, with at minimum 3 stages - to cook sugar                                                                                        |
+| Sugar cane Sticks    | Item Cooking  | to get harvested and cooked into sugar                                                                                                                   |
+| Sugar beet Plants    | Plant         | at the size of one tile, with at minimum 3 stages - to cook sugar                                                                                        |
+| Sugar beet Item      | Item          | to get cooked into sugar                                                                                                                                 |
+| Animals for Eggs     | Creatures     | Simple roaming wild animals, Bird, Duck, Chicken to gather eggs from                                                                                     |
+| Animals for Meat     | Creatures     | Simple roaming wild animals, Rat, Mouse, Boar, Turtle to gather meat from                                                                                |
+| Animals for Fishing  | Creatures     | Simple roaming fish to get catched                                                                                                                       |
+| Sleep animations                                                                                                                                                                              |||
+| Chop wood                                                                                                                                                                                     |||
+| Pick stone                                                                                                                                                                                    |||
+| Watering plants                                                                                                                                                                               |||
+| Dig earth                                                                                                                                                                                     |||
+| Better Ores                         || Better and more textures for ore blocks                                                                                                                  |
+| Temperature Icons    |               |                                                                                                                                                          |
+| Weather Icons        |               |                                                                                                                                                          |
+| Exotic Crops                        || More Crops and Plants, Ananas, Mango, Avocado, Bread Fruit, Guava, Lard/Oil/Fat, Lotus Root, Papaya, Passion Fruit, Pineapple, Taro Root, cactee fruits  |

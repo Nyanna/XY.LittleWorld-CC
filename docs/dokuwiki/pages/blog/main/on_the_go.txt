@@ -1,0 +1,12 @@
+====== Take a Break ======
+{{ :public:devlog:screens:base46.png?200|}}
+LW has hit its first Project goal, reaching alpha release state after 9 month. Time to take a break and see what was done and take a look into the future.
+  * very much performance improvements regarding multithreading, serialization, parallelism, net and disk IO
+  * server can now handle an huge amount of traffic and proccessing
+  * network traffic was highly optimized
+  * added 3 new trees and a Chicken
+  * lots of assets were replaced, trees, crops
+
+
+
+

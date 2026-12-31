@@ -1,0 +1,18 @@
+====== Closed AAAAAlphaaaaa!!! ======
+{{ :public:devlog:screens:base41.png?200|}}
+After some hard work the first server is up and running and the first alpha clients are distributed.
+
+  * selector control is lighter and an main menu button was added
+  * some light and simple global text chat was implemented
+  * added lots of security checks needed for getting public
+  * many code cleanups and relocation for release
+  * added an proper Ant build proccess for server and client
+  * improved network model and code to fix lagging
+\\
+
+
+
+
+
+
+

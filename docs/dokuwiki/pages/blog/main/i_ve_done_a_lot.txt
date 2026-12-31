@@ -1,0 +1,20 @@
+====== I've done a lot ======
+{{ :public:devlog:screens:base32.png?200|}}
+Step by step.
+
+  * lots of improvements to spawning, movement and placement code
+  * added new house materials, the roof, pillars and improved their model generation
+  * overhaul of the underground rendering mode which is now also usefull indoor
+  * made pathfinding more reliable
+\\
+
+
+
+
+
+
+
+
+
+
+

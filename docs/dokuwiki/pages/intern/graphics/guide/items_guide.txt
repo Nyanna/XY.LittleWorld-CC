@@ -1,0 +1,39 @@
+====== Item Guide ======
+(or Items and looks Xyan likes, dislikes and why ^_^)
+
+You have to really take this as "Xyan likes". It means not that any asset that hits at least one contra to get occluded. I think every artist has already an feeling about esthetics how color fits and so one...
+
+As the most simple solution(now) the items have one asset for laying on the ground and being displayed in inventory so:
+
+  * rocks/baskets/chests should have the correct perspective, cuz they are more often laying on the ground
+  * an apple must not, cuz its more often displayed in chests and inventories
+
+As you can see here, [[graphics:current|]], some chests and boxes share the game perspective but the most items not and it still looks good.
+
+As one wise man told us:
+|  //"Every asset is better than no asset"// -- Xyan  |
+===== Like =====
+{{:intern:graphics:guides:ent_basket1.png?nolink |}}{{:intern:graphics:guides:ent_basket2.png?nolink |}}{{:intern:graphics:guides:ent_basket3.png?nolink |}}{{:intern:graphics:guides:ent_goldbar.png?nolink |}}{{:intern:graphics:guides:ent_leaves.png?nolink |}}{{:intern:graphics:guides:ent_mushroomwhite.png?nolink| }}\\ \\
+|++ perfect smooth and deep shading not too strong \\ ++ smooth decent coloring not too saturated \\ ++ except the leaves not too dark shadows \\ ++ except the bar and mushroom not to strong outlines|-- no angle side perspective \\ -- resolution can be bigger|
+
+{{:intern:graphics:guides:rpg_maker_vx_flowers_and_pots_by_ayene_chan-d7kq66n.png?nolink|}}\\ 
+|++ good smooth and deep shading not too strong \\ ++ smooth decent coloring not too saturated \\ ++ no outlines |-- no angle side perspective \\ -- a little bit to detailed|
+{{:intern:graphics:guides:set_06.png?nolink|}}
+| ++ good smooth and simple shading \\ ++ not too much details \\ ++ acceptable perspective for most \\ ++ outlines acceptable \\ ++ herbs can be good destinguished from another  | -- seems to be whitened \\ -- can get a little more perspective \\ -- to low resolution  |
+
+===== Dislike =====
+{{:intern:graphics:guides:420_pixel_art_icons_for_rpg_by_7soul1-d25c1np.png?nolink|}}
+|++ good size/resolution|-- very flat shaded \\ -- crisp annoying black outlines \\ -- small colorset and dithered|
+
+{{:intern:graphics:guides:icon_food.png?nolink|}}
+|++interesting shading|-- flat frontal views \\ -- very tight perspective \\ --ugly dithered|
+
+{{:intern:graphics:guides:ico_container.png?nolink |}}
+-- to glossy highlights
+
+====== About linestyle ======
+
+  * as statet above i would prefer smooth lines
+  * its not requiered to have hard opacity boarders
+
+{{:intern:graphics:guides:lines.png?nolink |}}

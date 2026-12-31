@@ -1,0 +1,10 @@
+====== Crops & Mushrooms ======
+
+Hey guys see there, a lot of crops and mushrooms have grown.
+
+{{ :public:devlog:screens:base18.png?200|}}
+  * full growth cycle. some crops need around one season aka 1 day from seeding to harvesting
+  * actually dependent factors are daylight, in future planed are: wind,water,soil,temperature
+  * the environment conditons defines the quality and quality defines the growth, spreading and harvest amount
+  * have fun with 5 types of mushrooms, Radish, Berries, Cabbage, Carots, Cocumber, Corn, Eggplants, Onions, Pepper, Potatoes, Pumpkins, Tomatoes and Strawberries
+

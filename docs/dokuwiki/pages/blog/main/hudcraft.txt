@@ -1,0 +1,11 @@
+====== HudCraft ======
+{{ :public:devlog:screens:base26.png?200|}}
+Further work on HUD components moving towards the crafting system
+
+  * many tool windows have evolved from its minimalistic function
+  * selector window for debug spawn commands and with them the base for tabs
+  * startet working on craft recipe selection window
+  * first craft item are some wooden planks, further will be the first wooden parts tu build an house
+  * and a little tech update memory footprint has further optimized by 20%
+ //
+//

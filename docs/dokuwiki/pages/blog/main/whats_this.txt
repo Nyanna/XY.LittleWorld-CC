@@ -1,0 +1,19 @@
+====== Whats this?! ======
+
+{{ :public:devlog:screens:base52.png?200|}}
+Dont worry its no step back its just the new editor and a precondition to build a pool auf building templates. They are cheaper and faster to build than building one by one but they are not very customized ^^.
+  * some optical improvements, for placing items
+  * the growth tool now supports display auf tree, block and tile spawns
+  * some bugs regarding tree and block placement were fixed
+  * the whole biome generation was overhauled and adapted to the new tree and plant looks
+  * support for objects spaning multiple blocks or irregular shapes was added
+  * light shading was extended to cover objects and items
+  * some code using radom generators were improved using full cycle linear congruential generators
+
+
+
+
+
+
+
+

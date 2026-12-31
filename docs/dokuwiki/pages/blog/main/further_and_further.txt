@@ -1,0 +1,20 @@
+====== Further and further ======
+{{ :public:devlog:screens:base33.png?200|}}
+Step by step by step .. by step. Many gameplay related things were done.
+
+  * crop seeds can now be collected
+  * auto connecting fences can be build
+  * plants now have an info tab for plant related details
+  * complete weight and size system for inventory, complete interactions between inventories and external containers, also weight slows down
+\\
+
+
+
+
+
+
+
+
+
+
+

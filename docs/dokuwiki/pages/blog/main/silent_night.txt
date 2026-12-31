@@ -1,0 +1,26 @@
+====== Silent Night ======
+
+{{ :public:devlog:screens:base60.png?200|}}
+
+Due to the great work Angel has delivered, seasons have arived Little World and with that other great features.
+  * Dead tree assets were added for all trees
+  * Trunks and stumps were added for all trees
+  * new templates, improvements to the worldgenerator
+  * many cleanups and bugfixes, cleanups of old assets
+{{ :public:devlog:screens:base57.png?200|}}
+  * many gfx effects, all objects are now fading in, fixed some intersection glitches, selector cube is animated
+  * a new method for shader handling was added and with that a cool new water shader!
+  * horizon loading now adapts faster to moving
+  * added text scaling for all HUD texts
+  * added 4 new meadow decorations, added be hive, honneycomb, wax, candles and many recipes
+{{ :public:devlog:screens:base59.png?200|}}
+  * added many new meals like burger, pancakes and pizza
+  * added multiblock trees and objects
+  * you can now sleep and regenerate faster in a bed
+  * rain now has an impact on stamina and barells in open rain are filling with water
+  * and a big whoohoo, seasons are taking place starting with winter and autum
+  * and a second big whoohooo for the new cool snow effect shader
+
+
+
+

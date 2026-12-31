@@ -1,0 +1,12 @@
+====== Unfortunately there is no better visualization than code … ======
+//2018-04-15 22:51//
+
+[[:blog:main:20180330_192328|« Previous]] | [[:blog:facebook|Overview]] | [[:blog:main:20180710_052800|Next »]]
+
+Unfortunately there is no better visualization than code ^^. \\
+I invested one and a half day refactoring the codebase. After last implementing that cat/dog can play with wool and each other, the amount it took to add entity actions through all code layers was no longer very efficient and easy to maintain. Now mainly all actions are implemented in a single action definition describing all input, output and proccessing. Very technical matter :D
+
+{{:facebook:fotos_416228587276269:1653176408129972.png?500|}}
+
+----
+[[:blog:main:20180330_192328|« Previous]] | [[:blog:facebook|Overview]] | [[:blog:main:20180710_052800|Next »]]

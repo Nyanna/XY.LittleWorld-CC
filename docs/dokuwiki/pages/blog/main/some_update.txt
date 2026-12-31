@@ -1,0 +1,18 @@
+====== Some Update ======
+{{ :public:devlog:screens:base65.png?200|}}
+
+Whats happened in the meantime?
+I'am sorry for the lack of updates but we were fully focusing on the Steam Greenlight announce. The game was accepted 18 days after announce with a majority of >50% and over 700 votes given. Thank you :D
+
+  * we created new game logos, covers and account images
+  * the character redesign proccess is at full speed
+  * we moved a huge amount of our intern organisation structure to Google Docs
+  * of course fixed a lot of bugs
+  * terrain edge shading were added to easier detect terrain height and landforms
+  * now all entities on screen have an action indicator showing their current occupation
+  * refactored network stack und server user managment for future expansion and better stability
+  * all serverside data handling got cyclic backup routines
+  * removed lot of special handling code for local singleplayer modes
+  * some work regarding building templates, template preview
+
+

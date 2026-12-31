@@ -1,0 +1,9 @@
+====== So far ======
+{{ :public:showcase:screens:showcase.png?200|}}
+This post provides more technical updates but features a new [[public:showcase|Showcase]]
+
+  * damn new coastlines and beaches
+  * lot of improvements to terrain generation, multithreading, caching
+  * some debug mode extensions
+ //
+//

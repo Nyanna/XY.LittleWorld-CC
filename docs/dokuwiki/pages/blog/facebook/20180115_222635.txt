@@ -1,0 +1,14 @@
+====== In preparation to a broader usertest the code was fitted … ======
+//2018-01-15 22:26//
+
+[[:blog:facebook:20171221_164928|« Previous]] | [[:blog:facebook:start|Overview]] | [[:blog:facebook:20180325_215309|Next »]]
+
+In preparation to a broader usertest the code was fitted with a lot of JMX monitoring connectors. Also a lot of improvements and a extensive profiling have reduced the server memory footprint by 50% allowing an even greater world to fit in 2GB RAM. \\
+Have a nice week.
+
+{{:facebook:fotos_416228587276269:1560750177372596.png?500|}}
+
+{{:facebook:fotos_416228587276269:1560750247372589.avif?500|}}
+
+----
+[[:blog:facebook:20171221_164928|« Previous]] | [[:blog:facebook:start|Overview]] | [[:blog:facebook:20180325_215309|Next »]]

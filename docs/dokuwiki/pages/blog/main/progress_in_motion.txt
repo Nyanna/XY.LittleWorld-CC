@@ -1,0 +1,16 @@
+====== Progress in Motion ======
+{{ :public:devlog:screens:base39.png?200|}}
+The asset replacing has startet going further to first alpha release, thx to our two artists.
+
+  * created first promotional video, featuring some main aspects
+  * an component animation system was implemented, now some elements slides in and our
+  * action bar was implemented to see actual and future planed action for the character (like in sims)
+  * many assets were replaced, many items were introduced, water now slows down, some movement calculation improvements
+  * improve mouse input handling, improved underground mode handling and transition
+  * added water and milk, these can be filled into bottles and barrels
+  * elementar fishing is implemented
+  * some gameflow improvements in the early stages
+  * added overground stones and deco laying on the ground
+\\
+
+

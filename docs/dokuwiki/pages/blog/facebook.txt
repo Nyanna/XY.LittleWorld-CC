@@ -1,0 +1,22 @@
+====== Facebook Posts ======
+
+Chronologisch verkettet, neueste zuerst. [[:blog:main:20170925_094046|Zum ersten Post]]
+
+  * 2024-04-28 [[:blog:main:20240428_122315|Shared link]]
+  * 2019-03-26 [[:blog:main:20190326_004524|I just wanna share some progress:]]
+  * 2018-09-09 [[:blog:main:20180909_222046|Shared link]]
+  * 2018-09-08 [[:blog:main:20180908_005738|Little preview, sundawn with tinted cirrus clouds and …]]
+  * 2018-07-25 [[:blog:main:20180725_230124|Just some impression, coop ...]]
+  * 2018-07-22 [[:blog:main:20180722_234826|Now animals are spawning all over the world.]]
+  * 2018-07-10 [[:blog:main:20180710_052800|Just implementing the new Animals: Donkey, Fish, Pig, Cavy …]]
+  * 2018-04-15 [[:blog:main:20180415_225143|Unfortunately there is no better visualization than code …]]
+  * 2018-03-30 [[:blog:main:20180330_192328|Shared link]]
+  * 2018-03-27 [[:blog:main:20180327_045303|A little update on top. Now there spawn meteorite fragments …]]
+  * 2018-03-25 [[:blog:main:20180325_215309|Sorry for the late update but time is sparse more than ever …]]
+  * 2018-01-15 [[:blog:main:20180115_222635|In preparation to a broader usertest the code was fitted …]]
+  * 2017-12-21 [[:blog:main:20171221_164928|Shared link]]
+  * 2017-12-09 [[:blog:main:20171209_204412|My hand recovered to nearly 85%, so business as usual is …]]
+  * 2017-10-18 [[:blog:main:20171018_201854|Unfortunately last week i broke my left hand so some things …]]
+  * 2017-09-29 [[:blog:main:20170929_204450|Some other update from the meantime is that Angel did some …]]
+  * 2017-09-28 [[:blog:main:20170928_070706|Cuz more people are interessted in more regular updates i …]]
+  * 2017-09-25 [[:blog:main:20170925_094046|March this Year a opportunity came up to relocate to a …]]

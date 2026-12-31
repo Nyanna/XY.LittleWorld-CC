@@ -1,0 +1,13 @@
+====== Objects ======
+
+  * have to strictly follow the isometric perspective
+  * a object of one block dimension should have an resolution of 64x64px
+  * please use the template to draw and verify
+  * if using shadows please use a separate layer
+
+^ [[http://little-world.cc/lib/exe/fetch.php?media=intern:graphics:guides:objecttemplate.psd|Default Perspective Template]]  ^
+
+=== Minor errors ===
+{{:intern:graphics:guides:objects.png?600&nolink |}}{{:intern:graphics:guides:objects_cor.png?nolink |}}\\ 
+{{:intern:graphics:guides:objects_cor2.png?600&nolink |}}
+=== Corrected ===

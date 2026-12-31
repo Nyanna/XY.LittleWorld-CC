@@ -1,0 +1,19 @@
+====== Creatures ======
+Below you see an actual used human like creature, thats the prefered style through future assets should have an larger resolution.
+
+| {{:intern:graphics:guides:ch_josh.png?nolink |}}| <WRAP>
+  * actually used, 32x32 future assets should start at 64x64
+  * 8 directional movement N,S,E,W,NE,NW,SE,SW
+  * each action or movement is aligned in one row
+  * each row should have at leat 3 animations
+  * create movement row are actually top-down, SE,SW,NE,NW,S,E,W,N
+  * actual characters consists only of 3 frames copied to double them to 6
+  * creatures should strictly follow the isometric game perspective
+</WRAP> |
+
+Here you see some examples for other creatures based on the same asset set:
+
+{{:intern:graphics:guides:actor7_2.png?nolink |}}
+{{:intern:graphics:guides:messenger_e.png?nolink |}}
+{{:intern:graphics:guides:rat_c.png?nolink |}}
+{{:intern:graphics:guides:slimeking_b.png?nolink |}}

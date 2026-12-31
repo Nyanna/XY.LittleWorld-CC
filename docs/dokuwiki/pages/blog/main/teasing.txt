@@ -1,0 +1,22 @@
+====== Teasing ======
+
+
+{{ :public:devlog:screens:base63a.png?200|}}
+
+It was a difficult experience to learn screen recording, cutting and youtube uploads, some sound is off but, and thats the important thing, it features the current developement state of LittleWorld. You see the new Teaser on top of this page.
+
+  * there are now hue and saturation changes during seasons
+  * refactored to an new whole animation system for 3d objects with that trunks are now vibrating when choped.
+  * resources of chopping various stuff were reworked
+  * some new sounds were added
+  * much of bugfixes and technical refactorings and stability improvements
+  * optimized camera access zooming and panning
+  * whole game configuration was moves from CSV to YAML
+  * added new deco & grass & bones for tundra and dessert
+  * refactored some code accessing shader uniforms and attributes
+  * added 7 new templates and selection boxes now fits to templates size
+  * big hud overhaul nearly all frames are beautyfied
+  * added the last missing season spring to most trees
+
+
+

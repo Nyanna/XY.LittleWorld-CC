@@ -1,0 +1,98 @@
+====== Plants Guide ======
+(or Plants Xyan likes or dislike and why ^_^)
+
+You have to really take this as "Xyan likes". I think every artist has already an feeling about esthetics how color fits and so one...
+
+In a different way than items, plants and especially trees are very importent for the first impression the game creates. So its more difficult than just like or dislike, i will take you through a short curse.
+
+===== Crops/Plants =====
+Let us first get some overview over the simple crops.
+Crops are planes usually one block in size rendered at the correct angle in front of the camera.
+Plants can grow and change their apereance from seeds to 3 plant stages until the harvest state and after that getting dead or reseed or regrowth to another harvest cycle.\\
+They growth and spread accordingly to their environmental conditions.
+Plants are not limited to an specific amount of growing stages or lifecycle.
+
+{{:intern:graphics:guides:crops.png?nolink|}}\\
+  * would be nice to get more stages
+  * would be nice to get plant specific seed and dead sprites
+  * plants and their fruits should at least match in their color palette
+  * would be nice to get growing stages and harvest stages for trees as well
+
+----
+
+===== Trees =====
+
+Lets get over to trees and start at the reference tree style or more formally: the style Xyan likes ^_^ 
+You should now that instead of little plants trees got scaled severall blocks.
+
+  * trees should have the correct view angle, remember isometric (45° side, 35° up)
+  * all trees should share an common reference height and resolution also in details according to their attributes
+
+{{:intern:graphics:guides:good.png?nolink|}}\\
+
+  * good shading decent details
+  * the oak a little bit to dark
+  * the right one to bright
+  * all have an comparable size, resolution and grade of details so they can get relativ to each other scaled in the game
+
+----
+
+In the temperate climate is was no big challenge to select from an big candidate set enought matching trees.
+It was very challenging for other climates. Here is an example how you never should mix so much different styles.
+
+  * notice the trees are already adapted to match in color, saturation and contrast.
+{{:intern:graphics:guides:palms.png?nolink|}}\\
+  * the first right most looks good
+  * the second is acceptable but has too fuzzy leaves
+  * the third is fuzzy and skewed
+  * the fourth has an too high contrast but an good leave look and layout
+  * the last two are used for little growing palms and are not realy matching
+
+----
+The same story for the colder climates.
+
+{{:intern:graphics:guides:pines.png?nolink|}}\\
+
+  * the first from left is okay, leaves are too much hanging
+  * the second looks lesser okay but has the best trunk but an not matching shadow
+  * the last two have to few shades to much contrast and too few saturation
+
+----
+Here it what i was able to correct despite of that pixel style. little but enough...
+
+{{:intern:graphics:guides:corrections.png?nolink|}}
+  * color corrected all
+  * tried to reduce to much detail in relation to the games tree size
+  * adapted the trunk wood colors to the games wood color set
+  * for the last two i tried to redistribute the sparse contrast gradient
+
+----
+Before we get to the bad ones lets look at some that aren't bad but have an non adaptable style.
+
+{{:intern:graphics:guides:nomatch.png?nolink|}}\\
+  * the left two are more vector style with fine details
+  * the perspectives are incompatible
+  * the right ones have not enough contrast
+  * the right one have an too grainy look
+
+----
+Ok as last lets get to examples which are unusable for the game with their critics from left to right.
+
+{{:intern:graphics:guides:ugly1.png?nolink|}}\\
+
+  * to fuzzy to much strokes
+  * sideview and not realy something like a pine
+  * maybe realistic but to skewed 
+  * maybe usable as an tree monster
+  * weired perspective, inconsitent, too much details
+
+
+===== Fruits/Layers =====
+  * some trees should have fruit and blosom layers like the following
+
+{{:intern:graphics:guides:fruitlayer.png?nolink|}}\\
+
+This was an very comprehensive style guide but the same counting for the items counts here.
+Its just my point of view and its okay if the game gets an tree style which looks good for the majority.\\
+Also as large as the tree assets can get, and they are the biggest in the game, the most potential lays within.
+I won't crop the creativity when someone creates real or sureal trees which looks good.

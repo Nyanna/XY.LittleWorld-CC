@@ -1,0 +1,17 @@
+====== Daddy 2.0 ======
+{{ :public:devlog:screens:base67.png?200|}}
+
+New Characters are born and with them an overhauled character animation system. Part 1 for menus and dialogs and Part 2 for an player customizable character moving in 3D world following soon. What also happend?
+
+  * my 2nd Doughter was born
+  * template crafting is now final
+  * beautified HUD assets, frames & components, refactored, added scrolling
+  * added resting action
+  * fixed a lot of bugs of course
+  * server performance optimizations & optimized data handling, improved startup & shutdown sequence
+  * added periodic backups to server
+  * reduced mallocks and exchanged some concurrency implementations to specialised ones
+  * robustness for update launcher
+  * added runtime code compiling capabilities for server maintenance
+
+

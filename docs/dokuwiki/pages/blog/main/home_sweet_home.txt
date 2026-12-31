@@ -1,0 +1,14 @@
+====== Home sweet Home ======
+{{ :public:devlog:screens:base30.png?200|}}
+Further work on the crafting system is done.
+
+  * you're able to build walls, how amazing ^^
+  * more recipes are followed, more items
+  * big overhaul on the gameplay haptics
+  * the crafting progress frame earned an nice workbench asset
+\\
+
+
+
+
+

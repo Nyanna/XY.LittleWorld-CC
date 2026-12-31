@@ -1,0 +1,17 @@
+====== Just another Update ======
+
+{{ :public:devlog:screens:base68.png?200|}}
+
+Here are some examples of the huge updates during the last 2 month.
+GDrive showcase for lots of images regarding the changes:
+https://drive.google.com/open?id=0ByCHt8t9xU7VYmFkajRVNFB6Vk0
+
+  * dessert oasis & swamp ponds, carst landform, added new dessert tree
+  * big overhaul on caves and underground resource generation, realistic underground earth and stone layers
+  * big overhaul on underground display mode
+  * onground cave entrances
+  * lots of performance improvements and optimized memory allocations
+  * replaced and reworked all terrain assets, higher resolution
+  * added new character emotions, sleep, anger, blinking eyes
+  * beautified date and temperature display
+  * reduced crafting time and rewordt crafting and template selection frames

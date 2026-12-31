@@ -1,0 +1,37 @@
+====== Backlog - Assets ======
+I have externalyzed the prio a list from the styleguides.
+
+{{:intern:graphics:assets:ob_blacksmith0.png?nolink}}
+
+  * actual look, fits in perspective, shading and detail
+===== Objects =====
+^ Name                        ^ Type    ^ Comments                  ^ Ref Image                                                               ^ Current Asset  ^
+| Beehive reshape             |         |                           |                                                                         |                |
+| Mint Press/Coinage          | Object  | to make coins             | [[http://www.efemia.de/presse/images/hannes3.geburtstag106.jpg|Image]]  |                |
+| Stones/Mossy Stones         |         |                           |                                                                         |                |
+| burning animation campfire  |         |                           |                                                                         |                |
+| Forge                       |         | replacement for crafting  |                                                                         |                |
+
+
+===== Items =====
+^ Name               ^ Type  ^ Comments                           ^ Ref Image  ^ Current Asset  ^
+| seedbag rice       |       |                                    |            |                |
+| improvement, redo  |       | barrel, cocoa bean, wooden bucket  |            |                |
+
+===== Icons =====
+^ Name  ^ Type  ^ Comments  ^ Ref Image  ^ Current Asset  ^
+|       |       |           |            |                |
+
+===== Plants =====
+^ Name                                   ^ Type  ^ Comments                                     ^ Ref Image  ^ Current Asset  ^
+| water reed, single water lilly leaves  |       |                                              |            |                |
+| Shadows for Palms                      |       |                                              |            |                |
+| Shadows for crops                      |       |                                              |            |                |
+| Decorationplants                       |       | Flowers/Dead Trunks                          |            |                |
+| Trunks/Tree Stump                      |       |                                              |            |                |
+| lichen                                 |       | ground decoration for swamp, produces vines  |            |                |
+| Mushroom replacements                  |       |                                              |            |                |
+| Crop replacements                      |       |                                              |            |                |
+| Dead tree replacements                 |       |                                              |            |                |
+| Tree replacements                      |       |                                              |            |                |
+| Grass replacements                     |       |                                              |            |                |

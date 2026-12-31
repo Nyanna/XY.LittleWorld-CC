@@ -1,0 +1,14 @@
+====== Extending ======
+{{ :public:devlog:screens:base36b.png?200|}}
+[[graphics:roadmap|Asset guidelines]] were created and we now use the support of graphics artist Irena.
+
+  * many bugfixes regarding very large worlds
+  * new renderrecord on an even more worse laptop. 100 chunks in 3+2 layers
+  * extended crafting and cooking system with tons of new items and dishes
+  * added some more sounds
+  * improved movement and item info frame, improved world save games, improved segmented rendering on very large maps
+\\
+
+
+
+

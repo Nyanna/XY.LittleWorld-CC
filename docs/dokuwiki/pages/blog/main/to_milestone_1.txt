@@ -1,0 +1,19 @@
+====== To Milestone 1 ======
+{{ :public:devlog:screens:base31.png?200|}}
+The further features to reach milestone one are defined.
+To support proper ore distribution the terrain generator was refactored to use multiple frequencies for each terrain feature.
+
+  * terrain features like trees, climates and terrains are using different node grids
+  * caves are now spawning
+  * the codebase for the terrain generator has been cleaned
+  * tree patterns have now an stronger character
+\\
+
+
+
+
+
+
+
+
+

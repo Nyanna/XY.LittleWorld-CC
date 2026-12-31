@@ -1,0 +1,36 @@
+====== Let there be light ======
+{{ :public:devlog:screens:base43.png?200|}}
+Cuz its long ago since the last news and so much is done that i split these post.
+  * big overhaul on block appeareance and shading
+  * server now gots user permission handling and proper handles unique user ids
+  * permission now grants an special creative/editor mode to build
+  * droped items are now floating
+  * light physics model for ambient light were implemented. light has an effect on sight, growing plants and sleeping.
+  * underwater and onwater plants like lillyponds are now generated
+  * ant and bee hives were added
+
+====== Getting Deep ======
+{{ :public:devlog:screens:base42.png?200|}}
+
+  * project layout has been reorganized for continual integration builds
+  * items and tree textures now get mirrored and double visual recognition
+  * network infrastructure was reworked for better interleaving and more fluent gameplay
+  * dozen of bugfixes
+  * dozens of assets were updated and replaced by irina
+  * world borders got an visual improvement
+  * java vm bundled release from now on
+  * primitive cooking animation was added
+  * entity now automaticly goes prior to execute actions
+  * big overhaul of underground and inhouse rendering mode
+\\
+
+
+
+
+
+
+
+
+
+
+

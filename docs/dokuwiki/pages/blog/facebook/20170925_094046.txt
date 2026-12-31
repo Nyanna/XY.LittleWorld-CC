@@ -1,0 +1,20 @@
+====== March this Year a opportunity came up to relocate to a … ======
+//2017-09-25 09:40//
+
+« Previous | [[:blog:facebook:start|Overview]] | [[:blog:facebook:20170928_070706|Next »]]
+
+March this Year a opportunity came up to relocate to a house 8 km away. I tok this opportunity, moved, did a lot of crafting, planted tomatoes and seeded grass. So now i feel good enough here to get back to work. End of spring break. However i keept Irina, Vlad and Angel under workload :)
+
+  * Little World has a own Soundtrack of about an hour
+  * big overhaul of the sound aspects, more UI sounds, background sounds, distant object sounds, character sounds and sound events
+  * startet working on a abillity and trait system
+  * now you can play as a chicken, eat worms, lay eggs and breed
+  * improvements on the creature AI, creatures sleep in beds, chicken lay eggs, etc…
+  * the module and component initialization algorhythms are now more stable
+  * added noodles, spaghetti, bugs and other things
+  * ingame characters now have the new look
+
+{{:facebook:fotos_416228587276269:1452557328191882.png?500|}}
+
+----
+« Previous | [[:blog:facebook:start|Overview]] | [[:blog:facebook:20170928_070706|Next »]]

@@ -1,0 +1,14 @@
+====== Cooking ======
+Cooking dishes and meals consists of proccessing raw ingredients to simple dishes and components and further to complex meals.
+
+  * Primary GUI elements for cooking is the cooking frame
+  * GUI contains collage like elements to puzzle recipes together
+  * GUI contains large background images for facilities
+  * GUI contains background images for item classes like bowls, pans ...
+  * like many other assets the frame assets have an intentional blocky pixelart style
+
+Cooking Frame followed by Pans, Knifes, Bowls \\
+{{:intern:graphics:guides:overview.png?130 |}}
+{{:intern:graphics:guides:pans.png?100 |}}
+{{:intern:graphics:guides:knifes.png?100 |}}
+{{:intern:graphics:guides:bowls.png?100 |}}

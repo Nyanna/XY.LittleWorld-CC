@@ -1,0 +1,13 @@
+====== Clear Prospects ======
+{{ :public:devlog:screens:base40.png?200|}}
+The second generation skyview adapts seamless to weather and daytime conditions and it looks great ^^
+
+  * now all entities and trees are able to spawn minor objects like barks, apples or sticks
+  * from time to time some eggs are spawning in bush nests, also many new items and tools are added. different tiers for already existing tools are also added like the digstick.
+  * the last localized words are removed from the now icon driven world clock
+  * very many assets were replaced and corrected, the cooking screen now features very good looking assets from irina
+  * the AI now uses eatable items from inventory
+\\
+
+
+

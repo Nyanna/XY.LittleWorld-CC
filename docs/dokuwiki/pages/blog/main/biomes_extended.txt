@@ -1,0 +1,9 @@
+====== Biomes Extended ======
+{{ :public:devlog:screens:base22a.png?200|}}
+Several new Tile types are ready and integrated into the World-Generator.
+
+  * sand for cold and hot regions
+  * marsh, swamp, and jungle grass
+  * grass tiles for taiga and tundra in normal and dry variants
+  * savannah grass and snow see the complete chart [[this>lib/exe/detail.php?id=public%3Adevlog&media=public:devlog:screens:base22.png|here]]
+  * Tree and Bush configuration have been adapted to better fit the regions

@@ -1,0 +1,19 @@
+====== Crops Guide ======
+(or Plants Xyan likes or dislike and why ^_^)
+
+You have to really take this as "Xyan likes". I think every artist has already an feeling about esthetics how color fits and so one...
+
+===== Crops =====
+  * must not fit former stages
+  * its possible but not necessary to create dead and seed stages
+{{:intern:graphics:guides:crops.png?nolink}}\\ 
+  * crops growth in stages
+{{:intern:graphics:guides:crops_cycle.png?nolink}}\\ 
+  * must be look good when stacked
+{{:intern:graphics:guides:crops_stack.png?nolink}}
+
+===== Plants =====
+  * harvest stages must fit to former stages
+  * trees must not be stackable
+{{:intern:graphics:guides:appletree.png?nolink}}
+

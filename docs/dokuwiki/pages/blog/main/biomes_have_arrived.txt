@@ -1,0 +1,9 @@
+====== Biomes have Arrived ======
+
+Hey guys, i've paused the work on the minion ai to get these new biome world generation engine in.
+
+{{ :public:devlog:screens:base20.png?200|}}
+  * hilly, smooth greenland and desert but be prepared for more
+  * no hard biome borders, biomes a just an aggregate of moisture, temperature and height blended accross an node grid
+  * crops and trees have been extended to spawn with respect to their favored environment
+  * don't forget to see the 3 new pictures at the [[public:devlog|Screen Devlog]]

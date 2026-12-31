@@ -1,0 +1,20 @@
+====== Cuz more people are interessted in more regular updates i … ======
+//2017-09-28 07:07//
+
+[[:blog:main:20170925_094046|« Previous]] | [[:blog:facebook|Overview]] | [[:blog:main:20170929_204450|Next »]]
+
+Cuz more people are interessted in more regular updates i will raise the post amounts.
+
+I will start posting the changes since 2017/07/30 in individual posts. \\
+LW got a Skill/Profession/Abillity system consisting of two components to compensate the most lacks common MMORPG system have. \\
+The first part is a usual absolute one. you gain steady non linear progress (tanh(x*1.75)*1.05) in a task you're doing like chopping trees or farming. This component retains once you gain progress you'll never lose it reaching 12% after 6 Hours ingame doing a certain task. \\
+The second component covers your occupation of the last 10 ingame hours. So you gain the maximum benefit after continuously chopping trees for hours. \\
+With both components combined you can reach the maximum possible benefit. Therefore the characters level depends on their professions so doing a varity of actions leads to the fastest progress. \\
+With this system a player chopping seldomly in the last weeks is equals up to an player chopping trees the last 2 hours.
+
+have a nice day
+
+{{:facebook:fotos_416228587276269:1454906814623600.png?500|}}
+
+----
+[[:blog:main:20170925_094046|« Previous]] | [[:blog:facebook|Overview]] | [[:blog:main:20170929_204450|Next »]]

@@ -1,0 +1,11 @@
+====== HudCraft - Revenge ======
+{{ :public:devlog:screens:base27.png?200|}}
+In conjunction with several HUD/GUI improvements the crafting system has been introduced
+
+  * you're able to build two types of wooden floor ^^
+  * more recipes will follow
+  * recipe selection and overview (top left)
+  * crafting progress (bottom center) - place left for nice crafting animations
+  * the inventory frames are now more intelligent when moving and fast access is desired
+\\
+

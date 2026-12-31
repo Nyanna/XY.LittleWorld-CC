@@ -1,0 +1,29 @@
+====== Daisy Flowers ======
+{{ :public:devlog:screens:base51.png?200|}}
+Broad public announcement on Steam Greenlight is planed for this month. Also a [[https://www.patreon.com/little_world|Patreon]] site has launched to get broader support.
+  * launched ClaudFlare mirrors and added launcher splash screens
+  * addes torages for food, wood, stone & tools
+  * added some new furniture like bed, chest & cabinet
+  * stamina consumption for all actions except fishing
+  * further revised some game aspects
+  * further fixed a lot of bugs
+  * cooking is now queueable
+  * now materials laying on the ground are also used for crafting
+  * facing direction for furniture
+  * underground ore spreading has made more natural
+  * performance improvements on light calculation and chunk spawns
+  * added traps, meat and recipes for cooking
+  * added new waterplants
+  * spawing clams on the beach
+  * some changes on this site here, donation button, intro texts
+  * underground got new decorations, glowing crystal and a special kind of mushrooms
+  * new smooth camera movement
+  * some assets were replaced
+
+
+
+
+
+
+
+

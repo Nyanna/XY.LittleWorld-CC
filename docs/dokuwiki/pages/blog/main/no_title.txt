@@ -1,0 +1,24 @@
+====== No Title ======
+
+{{ :public:devlog:screens:base53.png?200|}}
+Steam greenlight announce was delayed and many quality aspects were improved and i just want to give an progress update.
+  * renderpipeline was improved
+  * lots of code were refactored and tested
+  * ogl state tracking and shader handling prior used from libgdx was replaced by own implementation as preparation for season and special effects shader
+  * sprite 2d plane technic was replaced by a folded plane variant fixing some z buffer issues
+  * some new assets were replaced
+  * some objects are not anymore affected by wind like seeds
+  * hud component structures and event handling were replaced and with that many minor bugs were fixed
+  * an game editor were added and with that support for saving and placing of object templates
+
+
+
+
+
+
+
+
+
+
+
+
