@@ -1,0 +1,71 @@
+# Feature cards of "About the Game" - loaded by index.html (relative path: about.yml).
+# Cards are shown in file order.
+#
+# Fields per card:
+#   title:  required, plain text
+#   image:  optional, relative path to index.html or https URL; cards without image get a compact style
+#   items:  optional list of bullet points, plain text (no HTML)
+#
+# Quote a value ("...") if it contains ": " or " #". Indent with spaces, not tabs.
+
+- title: An endless, procedural world
+  image: dokuwiki/media/public/about/world.jpg
+  items:
+    - Biomes, temperature, moisture, height, caves and water bodies
+    - A dynamic weather model and seasons
+    - Intelligent wild animals from ants to zebras
+    - Plants that grow and starve with light and environment
+    - Mysterious caves and living underground biomes
+    - Underwater landscapes and flowing fluids
+
+- title: Crafting
+  image: dokuwiki/media/public/about/craft.jpg
+  items:
+    - Thousands of items and objects to craft
+    - Refine materials or build big automated factories
+    - Build large cities
+    - Forge tools or burn clay and glass
+
+- title: Farming & animals
+  image: dokuwiki/media/public/about/farm.jpg
+  items:
+    - Farm and care for animals, as big or small as you want
+    - Cook recipes from your crops, even pizza
+    - Milk cows, shear sheep or slaughter pigs
+    - Drive big farming machinery
+
+- title: Digging & underground
+  image: dokuwiki/media/public/about/dig.jpg
+  items:
+    - Play a dwarf or live in caves, searching for minerals and treasures
+    - Forge with lava and reach the core of the world
+
+- title: Take a character or rule a tribe
+  image: dokuwiki/media/public/about/family.jpg
+  items:
+    - Marry the one of your dreams and have kids
+    - Build up complex relationships
+    - Grow old, or die from disease
+    - Share a single character or a whole family with friends
+    - Lead a dwarven tribe or another race
+
+- title: Alchemy & herbs
+  items:
+    - Find rare seeds, build mushroom farms and brew magic potions
+    - Inspired by real-world botany
+
+- title: Abilities & experience
+  items:
+    - Unique abilities per race and age
+    - Get better and more efficient as you learn
+    - Teach others to become more efficient
+    - Fish, chop, plow and many more …
+
+- title: Minigames
+  items:
+    - Enjoy funny minigames to gain advantages
+
+- title: Low numbers & imminent death
+  items:
+    - No level 99 and no 9,999,999 gold
+    - "Nothing lasts forever: every creature will die and anything achieved can be lost"

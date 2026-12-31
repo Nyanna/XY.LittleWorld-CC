@@ -1,0 +1,31 @@
+# New and Noteworthy - entries are loaded by index.html (relative path: news.yml).
+# Newest entries are sorted to the top by date, file order does not matter.
+# Image and video paths are relative to index.html.
+#
+# Supported fields per entry:
+#   date:   YYYY-MM-DD
+#   title:  required, plain text
+#   image:  optional, relative path or https URL
+#   video:  optional, YouTube URL (watch, youtu.be, embed, shorts); wins over image
+#   text:   optional, plain text (no HTML). Use "|" for multiple lines,
+#           an empty line starts a new paragraph.
+#
+# Only full-line comments are supported. Indent with spaces, not tabs.
+#
+# Example (remove the leading "# " to activate):
+#
+# - date: 2027-01-01
+#   title: Happy New Year
+#   image: dokuwiki/media/public/devlog/screens/base70.png
+#   text: |
+#     First paragraph of the update.
+#
+#     Second paragraph.
+#
+# - date: 2027-01-15
+#   title: Intro video
+#   video: https://www.youtube.com/watch?v=bJrr2TO3_5k
+#   text: Short description without HTML.
+- date: 2027-01-1
+  title: New Year - New Project Cleanup
+  text: Nice to see you again

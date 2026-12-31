@@ -44,8 +44,9 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem)}
 .site-header nav a:hover{opacity:1;color:var(--secondary)}
 
 /* hero */
-.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--primary) 100%);color:#fff;padding:3.5rem 0 4.5rem}
+.hero{background:linear-gradient(100deg,rgba(40,43,82,.8) 0%,rgba(40,43,82,.4) 50%,rgba(40,43,82,.08) 100%),url(facebook/media/Titelbilder_416228590609602/1452552824858999.avif) center/cover no-repeat,var(--dark);color:#fff;padding:3.5rem 0 4.5rem}
 .hero .container{display:grid;gap:2.5rem;align-items:center}
+.hero h1,.hero p{text-shadow:0 1px 10px rgba(40,43,82,.7)}
 .hero h1{font-size:clamp(2.4rem,7vw,4rem);margin-bottom:.3em}
 .hero h1 span{color:var(--accent)}
 .hero p{font-size:1.1rem;max-width:36em}
@@ -76,6 +77,17 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem)}
 .tile h3 a{color:var(--dark);text-decoration:none}
 .tile h3 a::after{content:"";position:absolute;inset:0}
 .tile:hover h3 a{color:var(--primary)}
+
+.tile-img iframe{width:100%;height:100%;border:0}
+.entry-text{margin-top:.5rem;font-size:.95rem}
+.entry-text p{margin:0 0 .6em;white-space:pre-line}
+.entry-text p:last-child{margin-bottom:0}
+.entry-text.clamped{display:-webkit-box;-webkit-line-clamp:4;line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.more{margin-top:.3rem;padding:0;border:0;background:none;color:var(--primary);font:inherit;font-weight:600;text-align:left;text-decoration:underline;cursor:pointer}
+.more[hidden]{display:none}
+.entry-body{margin:.4rem 0 .6rem}
+.entry-body img,.entry-body iframe{width:100%;border-radius:8px;margin-bottom:.5rem}
+.entry-body iframe{aspect-ratio:16/9;height:auto;border:0}
 
 /* archive */
 .archive{margin-top:2rem;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow)}
@@ -209,7 +221,7 @@ footer a{color:var(--accent)}
     </div>
 
     <details class="archive">
-      <summary><span><span class="when-closed">Show all 48 posts</span><span class="when-open">Hide all posts</span></span></summary>
+      <summary><span><span class="when-closed">Show all <span id="archive-count">48</span> posts</span><span class="when-open">Hide all posts</span></span></summary>
 
       <h3>Facebook posts</h3>
       <ul>
@@ -281,106 +293,7 @@ footer a{color:var(--accent)}
       <p>It is an <strong>MMPORP &amp; sandbox game</strong> that draws on Minecraft, Dwarf Fortress, Stranded, Lost in Blue, Second Life, Harvest Moon and Zelda, driven by a fixed-angle isometric 3D engine using pixel art. Developed by an international team, it has no usual organizational structure and is guided by a philosophical concept of self-development.</p>
     </div>
 
-    <div class="features">
-      <article class="feature">
-        <img src="dokuwiki/media/public/about/world.jpg" alt="" loading="lazy">
-        <div>
-          <h3>An endless, procedural world</h3>
-          <ul>
-            <li>Biomes, temperature, moisture, height, caves and water bodies</li>
-            <li>A dynamic weather model and seasons</li>
-            <li>Intelligent wild animals from ants to zebras</li>
-            <li>Plants that grow and starve with light and environment</li>
-            <li>Mysterious caves and living underground biomes</li>
-            <li>Underwater landscapes and flowing fluids</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature">
-        <img src="dokuwiki/media/public/about/craft.jpg" alt="" loading="lazy">
-        <div>
-          <h3>Crafting</h3>
-          <ul>
-            <li>Thousands of items and objects to craft</li>
-            <li>Refine materials or build big automated factories</li>
-            <li>Build large cities</li>
-            <li>Forge tools or burn clay and glass</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature">
-        <img src="dokuwiki/media/public/about/farm.jpg" alt="" loading="lazy">
-        <div>
-          <h3>Farming &amp; animals</h3>
-          <ul>
-            <li>Farm and care for animals, as big or small as you want</li>
-            <li>Cook recipes from your crops, even pizza</li>
-            <li>Milk cows, shear sheep or slaughter pigs</li>
-            <li>Drive big farming machinery</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature">
-        <img src="dokuwiki/media/public/about/dig.jpg" alt="" loading="lazy">
-        <div>
-          <h3>Digging &amp; underground</h3>
-          <ul>
-            <li>Play a dwarf or live in caves, searching for minerals and treasures</li>
-            <li>Forge with lava and reach the core of the world</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature">
-        <img src="dokuwiki/media/public/about/family.jpg" alt="" loading="lazy">
-        <div>
-          <h3>Take a character or rule a tribe</h3>
-          <ul>
-            <li>Marry the one of your dreams and have kids</li>
-            <li>Build up complex relationships</li>
-            <li>Grow old, or die from disease</li>
-            <li>Share a single character or a whole family with friends</li>
-            <li>Lead a dwarven tribe or another race</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature plain">
-        <div>
-          <h3>Alchemy &amp; herbs</h3>
-          <ul>
-            <li>Find rare seeds, build mushroom farms and brew magic potions</li>
-            <li>Inspired by real-world botany</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature plain">
-        <div>
-          <h3>Abilities &amp; experience</h3>
-          <ul>
-            <li>Unique abilities per race and age</li>
-            <li>Get better and more efficient as you learn</li>
-            <li>Teach others to become more efficient</li>
-            <li>Fish, chop, plow and many more …</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature plain">
-        <div>
-          <h3>Minigames</h3>
-          <ul>
-            <li>Enjoy funny minigames to gain advantages</li>
-          </ul>
-        </div>
-      </article>
-      <article class="feature plain">
-        <div>
-          <h3>Low numbers &amp; imminent death</h3>
-          <ul>
-            <li>No level 99 and no 9,999,999 gold</li>
-            <li>Nothing lasts forever: every creature will die and anything achieved can be lost</li>
-          </ul>
-        </div>
-      </article>
-    </div>
+    <div class="features" id="features"></div>
   </div>
 </section>
 
@@ -429,6 +342,222 @@ footer a{color:var(--accent)}
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
+
+<script src="yaml-lite.js"></script>
+<script>
+(function () {
+  'use strict';
+  const SOURCE = 'about.yml';
+  const grid = document.getElementById('features');
+
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+
+  function safeUrl(u) {
+    if (!u) return '';
+    if (/^https?:\/\//i.test(u)) return u;
+    return /^([a-z][a-z0-9+.-]*:|\/\/)/i.test(u) ? '' : u;
+  }
+
+  function normalize(items) {
+    return items
+      .filter((e) => e.title)
+      .map((e) => ({ title: e.title, image: safeUrl(e.image), items: [].concat(e.items || []) }));
+  }
+
+  function buildCard(f) {
+    const card = el('article', f.image ? 'feature' : 'feature plain');
+    if (f.image) {
+      const img = el('img');
+      img.src = f.image;
+      img.alt = '';
+      img.loading = 'lazy';
+      card.append(img);
+    }
+    const body = el('div');
+    body.append(el('h3', null, f.title));
+    if (f.items.length) {
+      const list = el('ul');
+      f.items.forEach((t) => list.append(el('li', null, t)));
+      body.append(list);
+    }
+    card.append(body);
+    return card;
+  }
+
+  fetch(SOURCE, { cache: 'no-cache' })
+    .then((res) => {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.text();
+    })
+    .then((src) => grid.replaceChildren(...normalize(parseYaml(src)).map(buildCard)))
+    .catch((err) => {
+      console.warn('Could not load ' + SOURCE + ':', err);
+      grid.replaceChildren(el('p', null, 'The feature list could not be loaded.'));
+    });
+})();
+</script>
+<script>
+(function () {
+  'use strict';
+  const SOURCE = 'news.yml';
+  const MAX_TILES = 6;
+  const PLACEHOLDER = 'dokuwiki/media/wiki/favicon.ico';
+
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+  // parseYaml() is provided by yaml-lite.js
+
+  function youtubeId(url) {
+    const m = /^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(url || '');
+    return m ? m[1] : '';
+  }
+
+  function safeUrl(u) {
+    if (!u) return '';
+    if (/^https?:\/\//i.test(u)) return u;
+    return /^([a-z][a-z0-9+.-]*:|\/\/)/i.test(u) ? '' : u;
+  }
+
+  function normalize(items) {
+    return items
+      .filter((e) => e.title)
+      .map((e) => ({
+        date: /^\d{4}-\d{2}-\d{2}$/.test(e.date || '') ? e.date : '',
+        title: e.title,
+        text: e.text || '',
+        video: youtubeId(e.video),
+        image: safeUrl(e.image)
+      }))
+      .sort((a, b) => b.date.localeCompare(a.date));
+  }
+
+  function mediaFor(e) {
+    if (e.video) {
+      const f = el('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + e.video;
+      f.title = e.title;
+      f.loading = 'lazy';
+      f.allow = 'encrypted-media; picture-in-picture';
+      f.allowFullscreen = true;
+      return f;
+    }
+    if (e.image) {
+      const img = el('img');
+      img.src = e.image;
+      img.alt = '';
+      img.loading = 'lazy';
+      return img;
+    }
+    return null;
+  }
+
+  function textFor(text) {
+    const box = el('div', 'entry-text');
+    text.split(/\n{2,}/).forEach((p) => box.append(el('p', null, p)));
+    return box;
+  }
+
+  function timeEl(date) {
+    const t = el('time', null, date);
+    t.dateTime = date;
+    return t;
+  }
+
+  function buildTile(e) {
+    const tile = el('article', 'tile');
+    const frame = el('div', 'tile-img');
+    let media = mediaFor(e);
+    if (!media) {
+      media = el('img', 'placeholder');
+      media.src = PLACEHOLDER;
+      media.alt = '';
+    }
+    frame.append(media);
+    const body = el('div', 'tile-body');
+    if (e.date) body.append(timeEl(e.date));
+    body.append(el('h3', null, e.title));
+    if (e.text) {
+      const text = textFor(e.text);
+      text.classList.add('clamped');
+      const more = el('button', 'more', 'Read more');
+      more.type = 'button';
+      more.hidden = true;
+      more.setAttribute('aria-expanded', 'false');
+      more.addEventListener('click', () => {
+        const open = !text.classList.toggle('clamped');
+        more.textContent = open ? 'Show less' : 'Read more';
+        more.setAttribute('aria-expanded', String(open));
+      });
+      body.append(text, more);
+      requestAnimationFrame(() => {
+        more.hidden = text.scrollHeight <= text.clientHeight + 1;
+      });
+    }
+    tile.append(frame, body);
+    return tile;
+  }
+
+  function buildArchiveItem(e) {
+    const li = el('li');
+    if (e.date) li.append(timeEl(e.date));
+    const toggle = el('button', 'more', e.title);
+    toggle.type = 'button';
+    toggle.setAttribute('aria-expanded', 'false');
+    const body = el('div', 'entry-body');
+    body.hidden = true;
+    toggle.addEventListener('click', () => {
+      if (!body.hasChildNodes()) {
+        const media = mediaFor(e);
+        if (media) body.append(media);
+        if (e.text) body.append(textFor(e.text));
+      }
+      body.hidden = !body.hidden;
+      toggle.setAttribute('aria-expanded', String(!body.hidden));
+    });
+    li.append(toggle, body);
+    return li;
+  }
+
+  function render(entries) {
+    const grid = document.querySelector('.tiles');
+    grid.querySelectorAll('.tag-new').forEach((n) => n.remove());
+    grid.prepend(...entries.slice(0, MAX_TILES).map(buildTile));
+    while (grid.children.length > MAX_TILES) grid.lastElementChild.remove();
+
+    const body = grid.firstElementChild.querySelector('.tile-body');
+    const tag = el('span', 'tag tag-new', 'Latest');
+    const time = body.querySelector('time');
+    if (time) time.after(tag); else body.prepend(tag);
+
+    const archive = document.querySelector('.archive');
+    const list = el('ul');
+    entries.forEach((e) => list.append(buildArchiveItem(e)));
+    archive.querySelector('summary').after(el('h3', null, 'Updates'), list);
+    const count = document.getElementById('archive-count');
+    count.textContent = Number(count.textContent) + entries.length;
+  }
+
+  fetch(SOURCE, { cache: 'no-cache' })
+    .then((res) => {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.text();
+    })
+    .then((src) => {
+      const entries = normalize(parseYaml(src));
+      if (entries.length) render(entries);
+    })
+    .catch((err) => console.warn('Could not load ' + SOURCE + ':', err));
+})();
+</script>
 
 </body>
 </html>
