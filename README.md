@@ -1,1 +1,1 @@
-# See [https://littleworld.xyan.icu/](littleworld.xyan.icu)
+# See [littleworld.xyan.icu](https://littleworld.xyan.icu/)
