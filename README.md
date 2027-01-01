@@ -1,7 +1,7 @@
 # Little World 
 > See [littleworld.xyan.icu](https://littleworld.xyan.icu/)
 
-A multiplayer sandbox and life-simulation game written in Java. It uses [libGDX](https://libgdx.com/) (LWJGL3 on the desktop) only as a thin platform layer for the window, OpenGL bindings, input events, file access and audio. The rendering pipeline, the GUI and the input handling are the project's own (see [libGDX: used and not used](#libgdx-used-and-not-used)). Players control characters in a procedurally generated block world. Characters have needs, an inventory and professions. They harvest, build, craft, cook, fish, keep animals and found settlements. The world runs on a server and is streamed to the clients chunk by chunk over a custom protocol.
+A multiplayer sandbox and life-simulation game written in Java. It uses [libGDX](https://libgdx.com/) (LWJGL3 on the desktop) only as a thin platform layer for the window, OpenGL bindings, input events, file access and audio. The rendering pipeline, the GUI and the input handling are the project's own. Players control characters in a procedurally generated block world. Characters have needs, an inventory and professions. They harvest, build, craft, cook, fish, keep animals and found settlements. The world runs on a server and is streamed to the clients chunk by chunk over a custom protocol.
 
 ## Features
 
