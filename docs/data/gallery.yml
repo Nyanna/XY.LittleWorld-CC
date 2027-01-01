@@ -1,0 +1,24 @@
+# Screenshots and videos gallery - loaded by index.html (relative path: gallery.yml).
+# One entry per line, shown in file order, images and videos mixed.
+#
+# Entry: YouTube URL (watch, youtu.be, embed or shorts) or image path
+# (relative to index.html, or https URL).
+
+- https://www.youtube.com/watch?v=ZhHp4n7RTrQ
+- https://www.youtube.com/watch?v=2hnCBgVu2Hs
+- https://www.youtube.com/watch?v=wCpEaukk0OY
+- https://www.youtube.com/watch?v=T_s3KZ4RieM
+- https://www.youtube.com/watch?v=zQG2gwvpG7I
+- https://www.youtube.com/watch?v=k-he_OQRL9w
+- https://www.youtube.com/watch?v=Yl05gqUyzV4
+- https://www.youtube.com/watch?v=awnLTN2-178
+- https://www.youtube.com/watch?v=izoINRbD0xE
+- https://www.youtube.com/watch?v=4S9gk3BDMUA
+- https://www.youtube.com/watch?v=MGWUiFuSmwU
+- https://www.youtube.com/watch?v=RIeSFqO2Qow
+- https://www.youtube.com/watch?v=bkqe6DHhkA0
+- https://www.youtube.com/watch?v=bJrr2TO3_5k
+- https://www.youtube.com/watch?v=AhaKlWFzDn4
+- https://www.youtube.com/watch?v=4TXyu_gygzo
+- https://www.youtube.com/watch?v=EkKuOwNBcc8
+- https://www.youtube.com/watch?v=tAbmHqtelEA

@@ -3,7 +3,7 @@
 
   const indentOf = (line) => line.length - line.trimStart().length;
 
-  // Minimal YAML subset: a list of flat maps. Values are plain or quoted scalars,
+  // Minimal YAML subset: a list of flat maps or of plain scalars. Values are plain or quoted scalars,
   // block scalars (| and >) or lists of scalars. Only full-line comments, no tabs.
   function scalar(v) {
     const q = v.charAt(0);
@@ -41,6 +41,13 @@
       }
 
       const m = line.match(/^(-\s+|\s+)([A-Za-z_][\w-]*):(?:\s+(.*))?$/);
+      const plain = !m && line.match(/^-\s+(.+)$/);
+      if (plain) {
+        items.push(scalar(plain[1].trim()));
+        item = null;
+        listKey = null;
+        continue;
+      }
       if (!m || (!item && m[1].charAt(0) !== '-')) throw new Error('Unsupported YAML at line ' + (i + 1));
       if (m[1].charAt(0) === '-') {
         item = Object.create(null);
