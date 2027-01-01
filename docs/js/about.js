@@ -3,18 +3,7 @@
   const SOURCE = 'data/about.yml';
   const grid = document.getElementById('features');
 
-  const el = (tag, cls, text) => {
-    const n = document.createElement(tag);
-    if (cls) n.className = cls;
-    if (text != null) n.textContent = text;
-    return n;
-  };
-
-  function safeUrl(u) {
-    if (!u) return '';
-    if (/^https?:\/\//i.test(u)) return u;
-    return /^([a-z][a-z0-9+.-]*:|\/\/)/i.test(u) ? '' : u;
-  }
+  const { el, safeUrl } = window.LW;
 
   function normalize(items) {
     return items
