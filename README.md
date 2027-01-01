@@ -1,2 +1,1 @@
-# XY.LittleWorld-CC
-Public access resources for Little World
+# See [https://littleworld.xyan.icu/](littleworld.xyan.icu)
